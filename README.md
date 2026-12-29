@@ -1,8 +1,22 @@
-# 医学大模型评测文献目录
+# 医学大模型与广义医学评测目录
 
-[评测目录](CATALOG.md) · [药物研发、医疗器械与医学电子](RELATED.md) · [数据集及获取条件](DATASETS.md) · [CSV 下载](benchmarks.csv) · [检索方法](METHODS.md) · [2024 年版](https://github.com/mesomer/Collection-of-healthcare-benchmark/blob/7f27181547b9f62e07a4303c7ea2e482c3d3eb0f/README.md)
+[临床大模型](CATALOG.md) · [广义医学](RELATED.md) · [临床数据集](DATASETS.md) · [临床 CSV](benchmarks.csv) · [广义医学 CSV](related.csv) · [检索方法](METHODS.md) · [2024 年版](https://github.com/mesomer/Collection-of-healthcare-benchmark/blob/7f27181547b9f62e07a4303c7ea2e482c3d3eb0f/README.md)
 
-截至 2026 年 12 月 29 日，临床目录共收录 140 项研究和数据资源，涵盖医学语言模型、多模态模型与医疗智能体的评测研究。目录主要按临床及研究任务编排，医学影像与视频、医学音频与生理信号按资料类型另列。同一份病例可以用来考查不同能力，查阅时可结合目录中的评测方式选择文献。
+截至 2026 年 12 月 29 日，[临床大模型目录](CATALOG.md)收录 140 项研究和数据资源，侧重医学语言模型、多模态模型与医疗智能体。[广义医学目录](RELATED.md)收录 26 个方向的 184 条记录，涵盖 57 项基准、66 项竞赛及 61 项参考资料、比较研究和评测平台。
+
+## 广义医学
+
+| 研究领域 | 评测方向 |
+| --- | --- |
+| 基础医学与转化研究 | [人类遗传](RELATED.md#genetics) · [单细胞](RELATED.md#single) · [空间组学](RELATED.md#spatial) · [数字病理](RELATED.md#micro) · [药物设计](RELATED.md#drug) |
+| 诊断与治疗 | [影像重建与分割](RELATED.md#imaging) · [放射诊断](RELATED.md#radiology) · [骨科](RELATED.md#msk) · [眼科、皮肤科与口腔](RELATED.md#special) · [超声](RELATED.md#ultrasound) · [放疗](RELATED.md#rt) · [手术](RELATED.md#surgery) |
+| 患者监测与康复 | [重症与预后](RELATED.md#ehr) · [心电与监护](RELATED.md#signal) · [睡眠与脑机接口](RELATED.md#neuro) · [心理与认知](RELATED.md#mental) · [康复](RELATED.md#rehab) · [活动与营养](RELATED.md#activity) |
+| 人群健康与医学研究 | [公共卫生](RELATED.md#public) · [环境与食品卫生](RELATED.md#environment) · [疗效与药物安全](RELATED.md#causal) · [系统综述](RELATED.md#evidence) |
+| 医学信息与工程 | [术语与编码](RELATED.md#coding) · [多中心数据共享](RELATED.md#privacy) · [医疗器械](RELATED.md#device) · [医学电子](RELATED.md#circuit) |
+
+## 临床大模型
+
+目录主要按临床及研究任务编排，医学影像与视频、医学音频与生理信号按资料类型另列。同一份病例可以用来考查不同能力，查阅时可结合目录中的评测方式选择文献。
 
 | 研究方向 | 代表性工作 |
 | --- | --- |
@@ -49,4 +63,4 @@ HealthBench 和 MediQ 都有多轮对话，模型能看到的病史却不同。H
 
 ## 更新目录
 
-在 [benchmarks.csv](benchmarks.csv) 中登记评测，在 [datasets.csv](datasets.csv) 中以评测名称关联数据集。每项评测的主要数据记录以 d 加数字编号，关联评测首位填写该项名称。其他使用同一数据的评测以英文分号分隔。共用的原始数据库用英文简称编号。运行 `python3 build.py`。收录标准和检索日期见[检索记录](METHODS.md)。
+在 [benchmarks.csv](benchmarks.csv) 中登记评测，在 [datasets.csv](datasets.csv) 中以评测名称关联数据集。每项评测的主要数据记录以 d 加数字编号，关联评测首位填写该项名称。其他使用同一数据的评测以英文分号分隔。共用的原始数据库用英文简称编号。广义医学条目在 [related.csv](related.csv) 中登记，按主要任务选择方向，注明类型、来源和获取方式。运行 `python3 build.py` 生成三份目录。收录标准和检索日期见[检索记录](METHODS.md)。
