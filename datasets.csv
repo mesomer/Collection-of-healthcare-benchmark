@@ -1,6 +1,6 @@
 编号,数据集,获取方式,许可标注,数据或说明,使用说明,关联评测,核对日期
 d001,MedHELM 数据集清单,混合,,https://doi.org/10.1038/s41591-025-04151-2,16 份公开，7 份需申请，另有 14 份非公开资料。,MedHELM,2026-12-29
-d002,Medmarks,混合,,https://github.com/MedARC-AI/medmarks,按仓库 Datasets 表逐项核对原数据许可，代码许可仅适用于代码。,Medmarks,2026-12-29
+d002,Medmarks,混合,,https://github.com/MedARC-AI/medmarks,各子集的许可见仓库中的 Datasets 表。,Medmarks,2026-12-29
 d003,MedBench（Liu 等）,混合,,https://medbench.opencompass.org.cn/,公开题库与平台自建题库并用，平台版本可能更新。,MedBench（Liu 等）,2026-12-29
 d004,CMB,公开,apache-2.0,https://huggingface.co/datasets/FreedomIntelligence/CMB,考试题和临床病例分开存放。,CMB,2026-12-29
 d005,CliMedBench,待核,,https://github.com/Optifine-TAT/CliMedBench,项目提供场景说明及补充材料，未核实完整题库的下载方式。,CliMedBench,2026-12-29

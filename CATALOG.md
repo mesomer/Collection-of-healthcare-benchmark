@@ -2,9 +2,9 @@
 
 [分类索引](README.md) · [数据集](DATASETS.md) · [CSV](benchmarks.csv) · [检索与纳入依据](METHODS.md)
 
-按主要用途归类，每个版本只列一次。规模按论文口径，可能与当前下载版本不同。“指标与比较方法”列出可供比较的指标，原论文未必全部采用。仅部分论文附有检索时的引用次数。
+目录按主要用途归类，样本量取自论文。“指标与比较方法”是编者的建议。部分论文附有检索时的引用次数。
 
-资源栏链接至代码库、数据页或项目主页。部分数据须另行申请，使用前请核对许可。“待核”表示暂未确认资源地址。
+“项目与数据”栏提供项目链接和数据获取条件。“待核”表示资源地址或获取方式待确认。
 
 - [综合评测](#g1)（7）
 - [医学考试](#g2)（6）
@@ -51,7 +51,7 @@
 
 | 名称 · 评测方式 | 评测内容 | 指标与比较方法 | 论文与引用 | 项目与数据 |
 | --- | --- | --- | --- | --- |
-| <a id="b-d014"></a>**PubMedQA** · 固定输入 | 给定摘要判断是、否或不确定，PQA-L 仅 1,000 条人工标注 | 准确率、宏 F1，不能据此推断检索能力 | [EMNLP-IJCNLP 2019](https://aclanthology.org/D19-1259/) | [项目页](https://pubmedqa.github.io/)<br>[数据·公开](DATASETS.md#d014) |
+| <a id="b-d014"></a>**PubMedQA** · 固定输入 | 给定摘要判断是、否或不确定，PQA-L 仅 1,000 条人工标注 | 准确率、宏 F1 | [EMNLP-IJCNLP 2019](https://aclanthology.org/D19-1259/) | [项目页](https://pubmedqa.github.io/)<br>[数据·公开](DATASETS.md#d014) |
 | <a id="b-d015"></a>**MIRAGE** · 检索 | 汇集 5 套医学问答的 7,663 题，对比检索增强配置 | 固定生成器，对比无检索与不同语料库 | [Findings ACL 2024](https://aclanthology.org/2024.findings-acl.372/) · [引 839](https://www.semanticscholar.org/paper/b798cf6af813638fab09a8af6ad0f3df6c241485) | [仓库](https://github.com/Teddy-XiongGZ/MIRAGE)<br>[数据·公开](DATASETS.md#d015)<br>[MedQA](DATASETS.md#d008)<br>[MedMCQA](DATASETS.md#d009)<br>[PubMedQA](DATASETS.md#d014) |
 | <a id="b-d016"></a>**M3Retrieve** · 检索 | 跨医学领域的多模态检索 | 按查询和目标模态报告 Recall@k | [EMNLP 2025](https://aclanthology.org/2025.emnlp-main.771/) | [仓库](https://github.com/AkashGhosh/M3Retrieve)<br>[数据·混合](DATASETS.md#d016) |
 | <a id="b-d017"></a>**MedHEB** · 检索 | 54 个数据集，107 项异构临床证据检索任务 | 同分布和跨分布检索结果，按证据粒度比较 | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139097) | [仓库](https://github.com/ziz-797/MedHEB)<br>[数据·混合](DATASETS.md#d017)<br>[MIMIC-CXR](DATASETS.md#cxr) |
