@@ -1,8 +1,8 @@
 # 医学大模型评测文献目录
 
-[评测目录](CATALOG.md) · [数据集及获取条件](DATASETS.md) · [CSV 下载](benchmarks.csv) · [检索方法](METHODS.md) · [2024 年版](https://github.com/mesomer/Collection-of-healthcare-benchmark/blob/7f27181547b9f62e07a4303c7ea2e482c3d3eb0f/README.md)
+[评测目录](CATALOG.md) · [药物研发、医疗器械与医学电子](RELATED.md) · [数据集及获取条件](DATASETS.md) · [CSV 下载](benchmarks.csv) · [检索方法](METHODS.md) · [2024 年版](https://github.com/mesomer/Collection-of-healthcare-benchmark/blob/7f27181547b9f62e07a4303c7ea2e482c3d3eb0f/README.md)
 
-截至 2026 年 12 月 29 日，共收录 100 项研究和数据资源，涵盖医学语言模型、多模态模型与医疗智能体的评测研究。目录主要按临床及研究任务编排，医学影像与视频、医学音频与生理信号按资料类型另列。同一份病例可以用来考查不同能力，查阅时可结合目录中的评测方式选择文献。
+截至 2026 年 12 月 29 日，临床目录共收录 100 项研究和数据资源，涵盖医学语言模型、多模态模型与医疗智能体的评测研究。目录主要按临床及研究任务编排，医学影像与视频、医学音频与生理信号按资料类型另列。同一份病例可以用来考查不同能力，查阅时可结合目录中的评测方式选择文献。
 
 | 研究方向 | 代表性工作 |
 | --- | --- |

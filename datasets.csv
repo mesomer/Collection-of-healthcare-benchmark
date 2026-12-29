@@ -57,7 +57,7 @@ d055,MedAgentBench v2,公开,,https://github.com/ericoericochen/medagentbenchv2,
 d056,MedAgentBoard,混合,,https://github.com/yhzhu99/MedAgentBoard,各子任务分开准备，涉及 MIMIC-IV 的部分需授权。,MedAgentBoard,2026-12-29
 d057,MedicalAgentsBench,公开,mit,https://huggingface.co/datasets/super-dainiu/MedicalAgentsBench,项目发布的难题子集，保留了原始题库名称。,MedicalAgentsBench,2026-12-29
 d058,MedMemoryBench,公开,cc-by-nc-sa-4.0,https://huggingface.co/datasets/Cyan27/MedMemoryBench,合成的纵向对话和记忆测试题。,MedMemoryBench,2026-12-29
-d059,MedEvoEval,待核,,https://github.com/huihuihenqiang/MedEvoEval,仓库附演示，论文用病例的 Kaggle 地址本次未能访问。,MedEvoEval,2026-12-29
+d059,MedEvoEval,公开,cc-by-nc-sa-4.0,https://www.kaggle.com/datasets/anonymousmedevoeval/medevoeval-anonymous-review-dataset,700 个模拟病例与相应的诊疗过程记录。,MedEvoEval,2026-12-29
 d060,REAL-MED,待核,,https://neurips.cc/virtual/2026/poster/139773,论文指向的匿名仓库返回 401，尚未核实替代下载地址。,REAL-MED,2026-12-29
 d061,MedUIGym,混合,,https://www.modelscope.cn/datasets/qiaoyitong/MedUIGym,ModelScope 发布部分任务。涉及病历的任务按原数据协议准备。,MedUIGym,2026-12-29
 d062,TrialAgentBench,公开,cc-by-4.0,https://huggingface.co/datasets/BradSegal/TrialAgentBench,模拟临床试验记录和分析任务。,TrialAgentBench,2026-12-29

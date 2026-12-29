@@ -6,12 +6,12 @@
 
 能否修改、再分发或商用，取决于具体许可。许可栏摘录数据卡或作者声明，空白表示未核实。代码许可不自动适用于配套数据。本次核对日期为 2026-12-29，未申请受限数据或逐一试下载。
 
-- [公开](#公开)（53）　作者提供公开下载地址或在仓库中附有数据。
+- [公开](#公开)（54）　作者提供公开下载地址或在仓库中附有数据。
 - [受限](#受限)（27）　作者限制访问，部分需注册、接受条款或申请授权。
 - [平台](#平台)（1）　研究者提交算法，原始数据留在评测平台。
 - [混合](#混合)（22）　同一研究使用多份材料，各自的获取条件不同。
 - [不公开](#不公开)（2）　论文或项目明确说明不分发的部分。
-- [待核](#待核)（5）　尚未核实完整数据的获取方式。
+- [待核](#待核)（4）　尚未核实完整数据的获取方式。
 
 ## 公开
 
@@ -46,6 +46,7 @@
 | <a id="d055"></a>[MedAgentBench v2](https://github.com/ericoericochen/medagentbenchv2) |  | 新增多步任务见 test_data_v2.json。 | [MedAgentBench v2](CATALOG.md#b-d055) |
 | <a id="d057"></a>[MedicalAgentsBench](https://huggingface.co/datasets/super-dainiu/MedicalAgentsBench) | mit | 项目发布的难题子集，保留了原始题库名称。 | [MedicalAgentsBench](CATALOG.md#b-d057) |
 | <a id="d058"></a>[MedMemoryBench](https://huggingface.co/datasets/Cyan27/MedMemoryBench) | cc-by-nc-sa-4.0 | 合成的纵向对话和记忆测试题。 | [MedMemoryBench](CATALOG.md#b-d058) |
+| <a id="d059"></a>[MedEvoEval](https://www.kaggle.com/datasets/anonymousmedevoeval/medevoeval-anonymous-review-dataset) | cc-by-nc-sa-4.0 | 700 个模拟病例与相应的诊疗过程记录。 | [MedEvoEval](CATALOG.md#b-d059) |
 | <a id="d062"></a>[TrialAgentBench](https://huggingface.co/datasets/BradSegal/TrialAgentBench) | cc-by-4.0 | 模拟临床试验记录和分析任务。 | [TrialAgentBench](CATALOG.md#b-d062) |
 | <a id="d064"></a>[χ-Bench](https://huggingface.co/datasets/actava/chi-bench) | apache-2.0 | 模拟医保流程的任务和规则文档。 | [χ-Bench](CATALOG.md#b-d064) |
 | <a id="d068"></a>[ChestAgentBench](https://huggingface.co/datasets/wanglab/chest-agent-bench) |  | 胸片问答文件，需按原项目说明准备图像。 | [ChestAgentBench](CATALOG.md#b-d068) |
@@ -149,6 +150,5 @@
 | --- | --- | --- | --- |
 | <a id="d005"></a>[CliMedBench](https://github.com/Optifine-TAT/CliMedBench) |  | 项目提供场景说明及补充材料，未核实完整题库的下载方式。 | [CliMedBench](CATALOG.md#b-d005) |
 | <a id="d045"></a>[ClinMAS](https://github.com/HICAI-ZJU/ClinMAS) |  | 程序可生成病例，未核实完整知识图谱和病例的分发范围。 | [ClinMAS](CATALOG.md#b-d045) |
-| <a id="d059"></a>[MedEvoEval](https://github.com/huihuihenqiang/MedEvoEval) |  | 仓库附演示，论文用病例的 Kaggle 地址本次未能访问。 | [MedEvoEval](CATALOG.md#b-d059) |
 | <a id="d060"></a>[REAL-MED](https://neurips.cc/virtual/2026/poster/139773) |  | 论文指向的匿名仓库返回 401，尚未核实替代下载地址。 | [REAL-MED](CATALOG.md#b-d060) |
 | <a id="d100"></a>[CSEDB](https://github.com/Medlinker-MG/CSEDB) |  | 仓库提供评估结果与补充资料，未确认全部题目能否下载。 | [CSEDB](CATALOG.md#b-d100) |
