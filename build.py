@@ -34,12 +34,12 @@ with (root / "benchmarks.csv").open(encoding="utf-8", newline="") as f:
 out = [
     "# 医学大模型评测目录",
     "",
-    "[选型指南](README.md) · [筛选用 CSV](benchmarks.csv) · [检索与纳入依据](METHODS.md)",
+    "[分类索引](README.md) · [CSV](benchmarks.csv) · [检索与纳入依据](METHODS.md)",
     "",
     "按主要用途归类，每个版本只列一次。规模按论文口径，可能与当前下载版本不同。"
-    "“建议报告”包含编者建议，原始评分协议以论文为准。引文为部分代表作的快照，空白不代表零引用。",
+    "“指标与比较方法”列出可供比较的指标，原论文未必全部采用。仅部分论文附有检索时的引用次数。",
     "",
-    "资源列标示入口类型。仓库可能只提供代码，数据页可能需要申请。受限提示并不穷尽，使用前请核对许可与数据协议。待核表示尚未确认独立资源。",
+    "资源栏链接至代码库、数据页或项目主页。部分数据须另行申请，使用前请核对许可。“待核”表示暂未确认资源地址。",
     "",
 ]
 for i, (title, items) in enumerate(groups.items(), 1):
@@ -47,7 +47,7 @@ for i, (title, items) in enumerate(groups.items(), 1):
 for i, (title, items) in enumerate(groups.items(), 1):
     out.extend([
         "", f'<a id="g{i}"></a>', "", f"## {title}", "",
-        "| 名称 · 协议 | 评测内容 | 建议报告 | 论文与引用 | 资源 |",
+        "| 名称 · 评测方式 | 评测内容 | 指标与比较方法 | 论文与引用 | 资源 |",
         "| --- | --- | --- | --- | --- |", *items,
     ])
 (root / "CATALOG.md").write_text("\n".join(out) + "\n", encoding="utf-8")
