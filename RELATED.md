@@ -22,6 +22,7 @@
 | [GuacaMol · JCIM 2019](https://doi.org/10.1021/acs.jcim.8b00839) · [摘要](https://pubmed.ncbi.nlm.nih.gov/30887799/) | 分布学习任务比较生成分子集与参考分子集的结构和性质分布。目标导向任务考查能否满足预设条件。 | [评测程序与参考数据说明](https://github.com/BenevolentAI/guacamol) |
 | [MOSES · Frontiers in Pharmacology 2020](https://doi.org/10.3389/fphar.2020.565644) | 结合有效性、唯一性、新颖性和内部多样性，检查生成结果是否集中在少数相似结构上。 | [数据划分和指标实现](https://github.com/molecularsets/moses) |
 | [PoseBusters · Chemical Science 2024](https://doi.org/10.1039/D3SC04185A) · [摘要](https://pubmed.ncbi.nlm.nih.gov/38425520/) | 在对接位置偏差之外，检查键长、几何构型及原子间碰撞。可单独统计位置接近参考结构但未通过物理检查的样本。 | [检查工具与数据说明](https://github.com/maabuu/posebusters) |
+| [分子性质预测评测 · JCTC 2026](https://doi.org/10.1021/acs.jctc.5c02081) | 在量子化学、理化性质、生理和生物物理任务中比较模型，考察训练集和测试集的划分对结果的影响。 | [数据、运行脚本和实验配置](https://github.com/Zongru-Li/Survey-and-Benchmarks-of-DL-for-Molecular-Property-Prediction-in-the-Foundation-Model-Era) |
 
 <a id="device"></a>
 
@@ -50,6 +51,7 @@
 | [PhysioNet/CinC 2011](https://physionet.org/content/challenge-2011/1.0.0/) | 判断移动采集的十二导联心电图是否需要重录。可分别统计误拒合格记录和接受不合格记录的比例。 | 竞赛页提供心电记录和质量判定规则。 |
 | [PhysioNet/CinC 2015](https://physionet.org/content/challenge-2015/1.0.0/) | 结合心电、动脉压或光电容积脉搏波判断重症监护中的心律失常报警。评价减少误报的同时是否漏掉真实报警。 | 竞赛页提供多通道记录、评分说明及部分参赛代码。 |
 | [BenchECG · npj Digital Medicine 2026](https://doi.org/10.1038/s41746-026-03196-y) | 在 8 个数据集、10 类任务上评估心电基础模型，比较不同信号及患者群体上的表现。 | [评测代码](https://github.com/dlaskalab/bench-xecg)，原始记录按各数据源的条件取得。 |
+| [Beyond the lab · Brain Informatics 2025](https://link.springer.com/article/10.1186/s40708-025-00290-x) | 24 名参与者分别佩戴 Emotiv EPOC X、Muse S 和 Mindtooth Touch，观看视频、执行多项任务并模拟驾驶。比较脑电伪迹、功率谱密度的稳定性与脑力负荷估计结果。 | 原始数据可向通讯作者申请。 |
 
 <a id="circuit"></a>
 
@@ -65,4 +67,4 @@
 
 ## 收录范围
 
-2026 年 12 月 29 日补检。按分子生成、器械验证、假肢控制、监护信号及电子设计查阅 Europe PMC、NeurIPS、ICLR、PhysioNet 和 SimTK，核对原论文、竞赛页或维护者仓库。保留被后续研究用作对照的早期数据。模型库、原始信号和正式竞赛在表中分别说明，不计入临床目录的条目数。
+2026 年 12 月 29 日补检。按分子生成与性质预测、器械验证、假肢控制、可穿戴脑电、监护信号及电子设计查阅 Europe PMC、NeurIPS、ICLR、PhysioNet 和 SimTK，核对原论文、竞赛页或维护者仓库。本次 Europe PMC [补检](METHODS.md#search3)另选入分子性质预测和可穿戴脑电评测各一项。保留被后续研究用作对照的早期数据。模型库、原始信号和正式竞赛在表中分别说明，不计入临床目录的条目数。

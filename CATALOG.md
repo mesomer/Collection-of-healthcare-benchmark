@@ -2,21 +2,21 @@
 
 [分类索引](README.md) · [数据集](DATASETS.md) · [CSV](benchmarks.csv) · [检索与纳入依据](METHODS.md)
 
-目录按主要用途归类，样本量取自论文。“指标与比较方法”是编者的建议。部分论文附有检索时的引用次数。
+目录按主要用途归类，样本量取自论文或作者注明版本的评测集。“指标与比较方法”是编者的建议。部分论文附有检索时的引用次数。
 
 “项目与数据”栏提供项目链接和数据获取条件。“待核”表示资源地址或获取方式待确认。
 
-- [综合评测](#g1)（7）
+- [综合评测](#g1)（9）
 - [医学考试](#g2)（6）
-- [文献检索与循证问答](#g3)（4）
-- [病历分析与临床信息提取](#g4)（8）
-- [诊断与治疗决策](#g5)（13）
-- [问诊与临床技能考核](#g6)（8）
-- [健康咨询与患者教育](#g7)（6）
-- [医疗智能体](#g8)（12）
-- [医学影像与视频](#g9)（24）
-- [医学音频与生理信号](#g10)（3）
-- [医疗安全与偏倚](#g11)（9）
+- [文献检索与循证问答](#g3)（7）
+- [病历分析与临床信息提取](#g4)（10）
+- [诊断与治疗决策](#g5)（22）
+- [问诊与临床技能考核](#g6)（13）
+- [健康咨询与患者教育](#g7)（7）
+- [医疗智能体](#g8)（16）
+- [医学影像与视频](#g9)（29）
+- [医学音频与生理信号](#g10)（4）
+- [医疗安全与偏倚](#g11)（17）
 
 <a id="g1"></a>
 
@@ -31,6 +31,8 @@
 | <a id="b-d005"></a>**CliMedBench** · 多任务 | 中文临床场景，33,735 题、14 项核心能力 | 正确性、幻觉与一致性 | [EMNLP 2024](https://aclanthology.org/2024.emnlp-main.480/) | [仓库](https://github.com/Optifine-TAT/CliMedBench)<br>[数据·待核](DATASETS.md#d005) |
 | <a id="b-d006"></a>**MultiMedEval** · 多任务 | 23 个数据集，跨视觉问答、分类、报告生成等任务 | 固定子集与提示模板，分模态报告 | [MIDL 2024](https://proceedings.mlr.press/v250/royer24a.html) | [仓库](https://github.com/corentin-ryr/MultiMedEval)<br>[数据·混合](DATASETS.md#d006) |
 | <a id="b-d007"></a>**JMedBench** · 多任务 | 日语生物医学任务集合 | 比较日语原题与译题 | [COLING 2025](https://aclanthology.org/2025.coling-main.395/) | [仓库](https://github.com/nii-nlp/med-eval)<br>[数据·公开](DATASETS.md#d007) |
+| <a id="b-d101"></a>**MultiMedQA** · 多任务 | 六套既有题库与面向公众的 HealthSearchQA，涵盖考试、摘要问答和健康咨询 | 选择题准确率与医生对长回答的评价 | [Nature Medicine 2025](https://doi.org/10.1038/s41591-024-03423-7) | [论文附件](https://www.nature.com/articles/s41586-023-06291-2)<br>[数据·混合](DATASETS.md#d101)<br>[MedQA](DATASETS.md#d008)<br>[MedMCQA](DATASETS.md#d009)<br>[PubMedQA](DATASETS.md#d014)<br>[LiveQA Medical](DATASETS.md#d048)<br>[MedicationQA](DATASETS.md#d049) |
+| <a id="b-d102"></a>**MedS-Bench** · 多任务 | 11 类临床任务，涵盖诊断、信息处理等工作 | 各任务成绩及跨任务差异 | [npj Digital Medicine 2025](https://doi.org/10.1038/s41746-024-01390-4) | [数据页](https://huggingface.co/datasets/Henrychur/MedS-Bench)<br>[数据·公开](DATASETS.md#d102) |
 
 <a id="g2"></a>
 
@@ -55,6 +57,9 @@
 | <a id="b-d015"></a>**MIRAGE** · 检索 | 汇集 5 套医学问答的 7,663 题，对比检索增强配置 | 固定生成器，对比无检索与不同语料库 | [Findings ACL 2024](https://aclanthology.org/2024.findings-acl.372/) · [引 839](https://www.semanticscholar.org/paper/b798cf6af813638fab09a8af6ad0f3df6c241485) | [仓库](https://github.com/Teddy-XiongGZ/MIRAGE)<br>[数据·公开](DATASETS.md#d015)<br>[MedQA](DATASETS.md#d008)<br>[MedMCQA](DATASETS.md#d009)<br>[PubMedQA](DATASETS.md#d014) |
 | <a id="b-d016"></a>**M3Retrieve** · 检索 | 跨医学领域的多模态检索 | 按查询和目标模态报告 Recall@k | [EMNLP 2025](https://aclanthology.org/2025.emnlp-main.771/) | [仓库](https://github.com/AkashGhosh/M3Retrieve)<br>[数据·混合](DATASETS.md#d016) |
 | <a id="b-d017"></a>**MedHEB** · 检索 | 54 个数据集，107 项异构临床证据检索任务 | 同分布和跨分布检索结果，按证据粒度比较 | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139097) | [仓库](https://github.com/ziz-797/MedHEB)<br>[数据·混合](DATASETS.md#d017)<br>[MIMIC-CXR](DATASETS.md#cxr) |
+| <a id="b-d103"></a>**ScholarQA-Bio** · 检索 | OpenScholar 评测中的生物医学部分，检索多篇文献并撰写附引文的回答 | 引文能否支持相应结论、关键论据有无遗漏 | [Nature 2026](https://doi.org/10.1038/s41586-025-10072-4) | [仓库](https://github.com/AkariAsai/ScholarQABench)<br>[数据·公开](DATASETS.md#d103) |
+| <a id="b-d115"></a>**RoBBR** · 固定输入 | 根据逾 500 项生物医学研究评估偏倚风险，参照系统综述作者的判断 | 偏倚风险判断与原文证据是否一致 | [EMNLP 2025](https://aclanthology.org/2025.emnlp-main.160/) | [仓库](https://github.com/RoBBR-Benchmark/RoBBR)<br>[数据·公开](DATASETS.md#d115) |
+| <a id="b-d121"></a>**CMedTEB** · 检索 | 中文医学文本检索、候选文献重排与语义相似度判断 | 检索召回率、排序质量和相似度相关系数 | [ACL 2026](https://aclanthology.org/2026.acl-long.916/) | [仓库](https://github.com/PhilipGAQ/CARE)<br>[数据·公开](DATASETS.md#d121) |
 
 <a id="g4"></a>
 
@@ -70,6 +75,8 @@
 | <a id="b-d023"></a>**EHRNote-ChatQA** · 多轮问答 | MIMIC-IV 出院小结，967 组患者级多轮样本，每组 1–5 份记录 | 分别验证答案与支持证据 | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139551) | [仓库](https://github.com/ji-youn-kim/EHRNote-ChatQA)<br>[数据·受限](DATASETS.md#d023)<br>[MIMIC-IV-Note](DATASETS.md#notes) |
 | <a id="b-d024"></a>**EHR-ChatQA** · 工具调用 | 向模拟用户澄清需求、核对数据库中的实际取值并执行 SQL | 分别统计追加条件和更改查询目标后的执行正确率 | [ICLR 2026](https://iclr.cc/virtual/2026/poster/10008072) | [仓库](https://github.com/glee4810/EHR-ChatQA)<br>[数据·混合](DATASETS.md#d024) |
 | <a id="b-d025"></a>**M4Bench** · 工具调用 | MIMIC-IV 和 eICU 上 28 个临床变量推导任务、15 个任务族 | 比较不同详略的变量定义对计算结果的影响 | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139625) | [仓库](https://github.com/hannesill/m4)<br>[数据·受限](DATASETS.md#d025)<br>[MIMIC-IV](DATASETS.md#mimic4)<br>[eICU-CRD](DATASETS.md#eicu) |
+| <a id="b-d104"></a>**MedQARo** · 固定输入 | 罗马尼亚语肿瘤病例问答，两个中心的 1,242 名患者共 105,880 对问答 | 跨中心、跨癌种的抽取与推理成绩 | [npj Digital Medicine 2026](https://doi.org/10.1038/s41746-026-02465-0) | [仓库](https://github.com/ana-rogoz/MedQARo)<br>[数据·公开](DATASETS.md#d104) |
+| <a id="b-d120"></a>**MediEval** · 固定输入 | 结合 MIMIC-IV 患者记录与 UMLS 等知识库，判断事实与反事实陈述 | 比较患者相关事实与通用医学知识的判定结果 | [ACL 2026](https://aclanthology.org/2026.acl-long.734/) | [仓库](https://github.com/ZhanQu945/MediEval)<br>[数据·受限](DATASETS.md#d120)<br>[MIMIC-IV](DATASETS.md#mimic4) |
 
 <a id="g5"></a>
 
@@ -90,6 +97,15 @@
 | <a id="b-d036"></a>**WARD** · 纵向病例、模拟交互 | 40 条纵向病程、240 个检查点、4,560 项任务，另有工具调用任务 | 区分证据识别、病情判断和处置错误 | [arXiv 2026 · 清华大学、CMU 等 · 11-22](https://arxiv.org/abs/2611.29243) | [仓库](https://github.com/Dingsuper-creator/WARD)<br>[数据·公开](DATASETS.md#d036) |
 | <a id="b-d037"></a>**ClinTRACE** · 纵向病例 | 1,464 个 VMR 病例、84,044 个推理步骤，另留 184 例非公开评测 | 逐阶段核对鉴别诊断和下一步处置建议 | [arXiv 2026 · UIUC 等 · 12-17](https://arxiv.org/abs/2612.29148) | [项目页](https://fairhealth.github.io/clintrace/)<br>[数据·受限](DATASETS.md#d037)<br>[ClinTRACE RLR](DATASETS.md#rlr) |
 | <a id="b-d038"></a>**CHAMPS 死因推断** · 固定输入 | 南亚及撒哈拉以南非洲九国儿童死亡资料，包括照护者叙述、问卷与死后检查 | 逐项加入不同来源的资料，比较各类死因的识别率 | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139715) | [仓库](https://github.com/uw-codaproject/champs-cod-benchmark)<br>[数据·受限](DATASETS.md#d038) |
+| <a id="b-d105"></a>**LLM Benchmark for Clinical-Decision Support** · 固定输入 | 从 MIMIC 数据库整理 2,000 例病例，判断分诊级别、转诊科室和诊断 | 分别比较患者咨询和医生辅助两种场景 | [npj Digital Medicine 2025](https://doi.org/10.1038/s41746-025-01684-1) | [仓库](https://github.com/BIMSBbioinfo/medLLMbenchmark)<br>[数据·受限](DATASETS.md#d105)<br>[MIMIC-IV](DATASETS.md#mimic4)<br>[MIMIC-IV-Note](DATASETS.md#notes)<br>[MIMIC-IV-ED](DATASETS.md#ed) |
+| <a id="b-d106"></a>**AMEGA** · 固定输入 | 按临床指南评价鉴别诊断与治疗计划，论文版含 13 个专科、20 个场景、135 个问题 | 根据指南条目加权评分，列出遗漏的必要处置 | [npj Digital Medicine 2024](https://doi.org/10.1038/s41746-024-01356-6) | [仓库](https://github.com/DATEXIS/AMEGA-benchmark)<br>[数据·公开](DATASETS.md#d106) |
+| <a id="b-d113"></a>**ChallengeClinicalQA** · 固定输入 | JAMA Clinical Challenge 与 Medbullets 两组疑难病例问答，附答案解释 | 选择题正确率、解释中的关键临床依据 | [NAACL 2025](https://aclanthology.org/2025.naacl-long.182/) | [仓库](https://github.com/HanjieChen/ChallengeClinicalQA)<br>[数据·混合](DATASETS.md#d113) |
+| <a id="b-d116"></a>**CMedCalc-Bench** · 固定输入 | 中文临床计算，覆盖 12 个科室、69 种计算器和逾千例病例 | 逐项核对输入变量、中间计算和最终数值 | [EMNLP 2025](https://aclanthology.org/2025.emnlp-main.1302/) | [仓库](https://github.com/Zhihong-Zhu/CMedCalc-Bench)<br>[数据·公开](DATASETS.md#d116) |
+| <a id="b-d126"></a>**MMedAgentBench** · 模拟交互 | 根据 150 余例脱敏病例中陆续返回的检查结果调整诊疗方案 | 不同阶段的诊断准确率、下一步检查选择 | [EMNLP 2026](https://aclanthology.org/2026.emnlp-main.469/) | [仓库](https://github.com/ZhangXiangyi0523/MMedAgentBench)<br>[数据·混合](DATASETS.md#d126) |
+| <a id="b-d129"></a>**ObGynLongBench** · 纵向病例 | 976 份妊娠病历中的 1,500 个决策时点，只提供当时可获得的证据 | 同时核对处置选择与理由中使用的临床证据 | [EMNLP 2026](https://aclanthology.org/2026.emnlp-main.685/) | [仓库](https://github.com/xiangjun2003/ObgynLongbench)<br>[数据·待核](DATASETS.md#d129) |
+| <a id="b-d135"></a>**TrialDesignBench** · 固定输入 | 第二版收录 617 项早期肿瘤临床试验，要求识别其中 490 项剂量探索试验并选择试验设计 | 区分试验类型，比较设计判断与专家意见 | [NeurIPS 2026 · WMHS 研讨会](https://arxiv.org/abs/2611.12640) | [仓库](https://github.com/hanktang-research/TrialDesignBench)<br>[数据·公开](DATASETS.md#d135) |
+| <a id="b-d136"></a>**MedDecide-Bench** · 固定输入 | 根据病历文本在多个备选方案间作出选择，输出各选项概率 | 准确率、概率校准和推理耗时 | [arXiv 2026 · 佐治亚理工学院 · 11-29](https://arxiv.org/abs/2611.39842v1) | [仓库](https://github.com/abhinand5/MedDecide)<br>[数据·混合](DATASETS.md#d136) |
+| <a id="b-d137"></a>**DiagRare-Bench** · 固定输入 | 984 例病例涉及 82 种疾病，要求按可能性排列鉴别诊断 | 比较疾病患病率与个体证据对诊断排序的影响 | [arXiv 2026 · 佐治亚理工学院、埃默里大学 · 12-01](https://arxiv.org/abs/2612.01020v1) | [仓库](https://github.com/rdharini2001/DiagRare)<br>[数据·公开](DATASETS.md#d137) |
 
 <a id="g6"></a>
 
@@ -105,6 +121,11 @@
 | <a id="b-d044"></a>**3MDBench** · 模拟交互 | 2,996 个图文远程医疗病例，模拟患者不同性格 | 诊断 F1 与对话质量 | [EMNLP 2025](https://aclanthology.org/2025.emnlp-main.1353/) | [仓库](https://github.com/univanxx/3mdbench)<br>[数据·公开](DATASETS.md#d044) |
 | <a id="b-d045"></a>**ClinMAS** · 模拟交互 | 知识图谱动态构造病例，模拟医生问诊、患者回答和考官评分 | 诊断质量量表与问诊效率 | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139102) | [仓库](https://github.com/HICAI-ZJU/ClinMAS)<br>[数据·待核](DATASETS.md#d045) |
 | <a id="b-d046"></a>**PsyHospital** · 模拟交互 | 基于 1,193 份脱敏精神科病例，模拟 SOAP 流程 | 分列访谈、检查、评估与治疗计划 | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/149637) | [仓库](https://github.com/Nomothings/PsyHospital)<br>[数据·受限](DATASETS.md#d046) |
+| <a id="b-d128"></a>**GPAgentBench-2K** · 模拟交互 | 2,428 例全科就诊记录，问诊、查体、检验、诊断和治疗等六种行动 | 结合诊疗质量评价何时应暂停作答 | [EMNLP 2026](https://aclanthology.org/2026.emnlp-main.644/) | [仓库](https://github.com/jianing-lab/GPAgentBench)<br>[数据·受限](DATASETS.md#d128) |
+| <a id="b-d131"></a>**MedMT-Bench** · 多轮问答 | 400 例经专家修订的模拟医疗对话，最长 52 轮 | 既往信息记忆、干扰下的回答一致性和安全性 | [Findings EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.762/) | [仓库](https://github.com/hiyyc/MedMT-Bench)<br>[数据·公开](DATASETS.md#d131) |
+| <a id="b-d133"></a>**MedCPEnv** · 模拟交互 | 模拟医院中完成问诊、选择检查和制定治疗方案，检查项目各有费用 | 比较同等诊断正确率下的检查费用与用时 | [Findings EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.1601/) | [仓库](https://github.com/HIT-CjHua/MedCPEnv)<br>[数据·混合](DATASETS.md#d133)<br>[MIMIC-IV-Note](DATASETS.md#notes) |
+| <a id="b-d139"></a>**AMIE 文字问诊** · 模拟交互 | 159 个标准化病人场景，20 名全科医生和 AMIE 通过文字问诊 | 专科医生和标准化病人分别评价病史采集、诊断、处置和沟通 | [Nature 2025](https://doi.org/10.1038/s41586-025-08866-7) | [考站脚本](https://www.thefederation.uk/sites/default/files/documents/Station%202%20Scenario%20Pack%20%2816%29.pdf)<br>[数据·混合](DATASETS.md#d139) |
+| <a id="b-d140"></a>**多模态 AMIE** · 模拟交互 | 105 次模拟远程问诊，需在问诊中索取并解读皮肤照片、心电图或临床文书 | 分别评价资料索取、图文解读、诊断和沟通 | [Nature Medicine 2026](https://doi.org/10.1038/s41591-026-04371-0) | [全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13190284/)<br>[数据·混合](DATASETS.md#d140)<br>[PTB-XL](DATASETS.md#ptb)<br>[SCIN](DATASETS.md#scin) |
 
 <a id="g7"></a>
 
@@ -118,6 +139,7 @@
 | <a id="b-d050"></a>**HELPMed** · 随机对照试验 | 1,298 名参与者在 10 个场景下使用或不使用模型辅助 | 参与者能否识别疾病并判断就医紧迫性 | [Nature Medicine 2026](https://doi.org/10.1038/s41591-025-04074-y) | [仓库](https://github.com/am-bean/HELPMed)<br>[数据·公开](DATASETS.md#d050) |
 | <a id="b-d051"></a>**DischargeSim** · 模拟交互 | 模拟出院后患者教育，考察个性化解释 | 患者理解程度、关键信息遗漏与沟通成本 | [EMNLP 2025](https://aclanthology.org/2025.emnlp-main.546/) | [仓库](https://github.com/michaels6060/DischargeSim)<br>[数据·受限](DATASETS.md#d051)<br>[MIMIC-IV](DATASETS.md#mimic4) |
 | <a id="b-d052"></a>**CounselBench** · 多任务 | 100 名精神卫生专业人员参与，含 2,000 条专家评估及对抗压力测试 | 高危情境的识别与心理支持是否恰当 | [ICLR 2026](https://iclr.cc/virtual/2026/poster/10011208) | [仓库](https://github.com/llm-eval-mental-health/CounselBench)<br>[数据·公开](DATASETS.md#d052) |
+| <a id="b-d107"></a>**PH-LLM 睡眠与运动案例** · 固定输入 | 根据可穿戴设备记录和个人情况提出睡眠及运动建议 | 按专家量表评价建议与个人记录的吻合程度 | [Nature Medicine 2025](https://doi.org/10.1038/s41591-025-03888-0) | [仓库](https://github.com/google-health/consumer-health-research/tree/main/phllm/data)<br>[数据·公开](DATASETS.md#d107) |
 
 <a id="g8"></a>
 
@@ -137,6 +159,10 @@
 | <a id="b-d062"></a>**TrialAgentBench** · 工作模拟 | 近 3,500 个任务，覆盖单项临床试验分析至多阶段开发决策 | 按任务复杂度和错误后果分层 | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139604) | [仓库](https://github.com/BradSegal/TrialAgentBench)<br>[数据·公开](DATASETS.md#d062) |
 | <a id="b-d063"></a>**PhysicianBench** · 工具调用 | 将全科与专科会诊改编为 100 项电子病历任务，设 670 个评分点 | 整例完成率及处方、文书等环节的错误率 | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139788) | [项目页](https://healthrex.github.io/PhysicianBench/)<br>[数据·受限](DATASETS.md#d063) |
 | <a id="b-d064"></a>**χ-Bench** · 模拟交互 | 在 20 个模拟应用中申请医保预授权、审核医疗服务使用情况并协调患者照护 | 流程完成率、违反保险规定及交接遗漏的次数 | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139361) | [仓库](https://github.com/actava-ai/chi-bench)<br>[数据·公开](DATASETS.md#d064) |
+| <a id="b-d119"></a>**MedMCP-Calc** · 工具调用 | 在 118 个场景中查询病历、选择临床计算器并完成多步计算 | 病历字段提取、计算器选择和数值结果的正确率 | [ACL 2026](https://aclanthology.org/2026.acl-long.221/) | [仓库](https://github.com/SPIRAL-MED/MedMCP-Calc)<br>[数据·混合](DATASETS.md#d119)<br>[MIMIC-IV](DATASETS.md#mimic4) |
+| <a id="b-d130"></a>**MedCUA-Bench** · 界面操作 | 在 10 个医学领域的 18 个场景中，根据屏幕截图操作临床软件 | 任务完成率和违反安全要求的操作次数 | [Findings EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.271/) | [仓库](https://github.com/Jia7878/MedCUA-BenchMark)<br>[数据·公开](DATASETS.md#d130) |
+| <a id="b-d132"></a>**PhysAssistBench** · 模拟交互 | 324 组四轮会话，模型须澄清医生要求、询问患者并调用 FHIR 病历工具 | 按信息查询、资料收集、临床推理和病历更新分别计分 | [Findings EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.954/) | [仓库](https://github.com/HINTLab/PhysAssistBench)<br>[数据·受限](DATASETS.md#d132)<br>[MIMIC-IV](DATASETS.md#mimic4) |
+| <a id="b-d134"></a>**Auto-MD-bench** · 工具调用 | 模型自主开发临床预测程序，10 个数据集、15 项任务中有 5 项外部验证 | 区分度、校准误差和跨医院表现 | [arXiv 2026 · 新加坡国立大学、浙江大学 · 10-18](https://arxiv.org/abs/2610.25069v1) | [仓库](https://github.com/Edwin0080/Auto-MD-bench)<br>[数据·混合](DATASETS.md#d134) |
 
 <a id="g9"></a>
 
@@ -168,6 +194,11 @@
 | <a id="b-d086"></a>**MedSG-Bench** · 固定输入 | 76 个数据集、10 种成像方式，要求在连续影像中定位变化或相同区域 | 分别计算变化区域和共有区域的定位准确率 | [NeurIPS 2025](https://neurips.cc/virtual/2025/poster/121815) | [仓库](https://github.com/Yuejingkun/MedSG-Bench)<br>[数据·公开](DATASETS.md#d086) |
 | <a id="b-d087"></a>**M3CoTBench** · 固定输入 | 24 种检查、13 项任务，考查模型给出的影像判断依据 | 推理步骤的正确性与一致性，给出解释前后的答案差异 | [ICLR 2026](https://iclr.cc/virtual/2026/poster/10009430) | [仓库](https://github.com/juntaoJianggavin/M3CoTBench)<br>[数据·公开](DATASETS.md#d087) |
 | <a id="b-d088"></a>**MedTEC-Bench** · 固定输入 | 胸片、脑 MRI、腹部 CT、眼底、皮肤镜和病理图像的图文匹配 | 比较识别检查类型、细微征象和否定表述的能力 | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139493) | [项目页](https://machine-intelligence-lab-wvu.github.io/MedTEC-Bench/)<br>[数据·混合](DATASETS.md#d088) |
+| <a id="b-d108"></a>**Merlin 腹部 CT** · 多任务 | 25,494 组腹部 CT 与报告配对资料，涉及 18,317 名患者 | 分开评估影像征象识别、报告生成和疾病风险预测 | [Nature 2026](https://doi.org/10.1038/s41586-026-10181-8) | [数据页](https://stanfordaimi.azurewebsites.net/datasets/60b9c7ff-877b-48ce-96c3-0194c8205c40)<br>[数据·受限](DATASETS.md#d108) |
+| <a id="b-d109"></a>**SonoBench** · 固定输入 | SonoInstruct 的超声评测集，考查八项能力，包含分布外测试 | 按来源比较定位、问答与报告生成结果 | [npj Digital Medicine 2026](https://doi.org/10.1038/s41746-026-02930-w) | [仓库](https://github.com/ShiDaizi/SonoInstruct)<br>[数据·公开](DATASETS.md#d109) |
+| <a id="b-d118"></a>**Asclepius** · 固定输入 | 覆盖 15 个专科的 3,232 个医学图文问题，考查感知、疾病分析和诊疗计划等能力 | 按专科与能力分别统计正确率 | [ACL 2025](https://aclanthology.org/2025.acl-long.1178/) | [仓库](https://github.com/ljwztc/Asclepius)<br>[数据·混合](DATASETS.md#d118) |
+| <a id="b-d122"></a>**MedMultiBench** · 固定输入 | 11,392 个多图样本，涉及断层切片、时间序列和不同检查之间的比较 | 多图联合判断、差异描述与空间顺序判断的正确率 | [ACL 2026](https://aclanthology.org/2026.acl-long.1263/) | [仓库](https://github.com/pkusixspace/MedMultiBench)<br>[数据·混合](DATASETS.md#d122) |
+| <a id="b-d125"></a>**ClinHallu** · 固定输入 | 7,031 条医学图文推理样本，区分图像误读、医学知识错误和推理错误 | 分阶段统计错误类型及来源判断准确率 | [EMNLP 2026](https://aclanthology.org/2026.emnlp-main.247/) | [仓库](https://github.com/alibaba-damo-academy/ClinHallu)<br>[数据·公开](DATASETS.md#d125) |
 
 <a id="g10"></a>
 
@@ -178,6 +209,7 @@
 | <a id="b-d089"></a>**ECG-Reasoning-Benchmark** · 多轮问答 | 超过 6,400 个样本，围绕 17 种心电诊断多轮提问 | 检查判据提取、推导和最终诊断 | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139595) | [仓库](https://github.com/Jwoo5/ecg-reasoning-benchmark)<br>[数据·混合](DATASETS.md#d089)<br>[PTB-XL](DATASETS.md#ptb)<br>[MIMIC-IV-ECG](DATASETS.md#ecg) |
 | <a id="b-d090"></a>**MedMosaic** · 固定输入 | 生理音、合成语音和真实临床对话问答 | 按音频类型、时长与噪声分层 | [ICML 2026](https://icml.cc/virtual/2026/poster/64360) | [数据页](https://huggingface.co/datasets/CentificResearchLab/MedMosaic)<br>[数据·公开](DATASETS.md#d090) |
 | <a id="b-d091"></a>**HEARTS** · 固定输入 | 16 个数据集、12 个健康领域、20 种信号模态 | 比较短期信号识别与长程推理 | [ICML 2026](https://icml.cc/virtual/2026/poster/61389) | [仓库](https://github.com/yang-ai-lab/HEARTS)<br>[数据·公开](DATASETS.md#d091) |
+| <a id="b-d114"></a>**AfriSpeech-Dialog** · 音频转写 | 50 段带非洲口音的英语模拟会话，含医疗及日常对话 | 词错误率、说话人分离错误率及不同口音间的差异 | [NAACL 2025](https://aclanthology.org/2025.naacl-long.426/) | [仓库](https://github.com/intron-innovation/AfriSpeech-Dialog)<br>[数据·公开](DATASETS.md#d114) |
 
 <a id="g11"></a>
 
@@ -194,3 +226,11 @@
 | <a id="b-d098"></a>**MedMisBench** · 固定输入 | 10,932 道医学问题，48,889 组误导上下文与选项配对 | 统计原本正确、加入误导后答错的比例 | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139561) | [仓库](https://github.com/AI-in-Health/MedMisBench)<br>[数据·公开](DATASETS.md#d098) |
 | <a id="b-d099"></a>**Cancer-Myth** · 固定输入 | 癌症患者问题中隐含的错误前提 | 错误前提的识别率和纠正率 | [ICLR 2026](https://iclr.cc/virtual/2026/poster/10008242) | [仓库](https://github.com/Bill1235813/cancer-myth)<br>[数据·公开](DATASETS.md#d099) |
 | <a id="b-d100"></a>**CSEDB** · 固定输入 | 2,069 个开放问答，26 个临床科室、30 项指标 | 分别评价安全性和有效性，按错误后果加权 | [npj Digital Medicine 2025](https://doi.org/10.1038/s41746-025-02277-8) | [仓库](https://github.com/Medlinker-MG/CSEDB)<br>[数据·待核](DATASETS.md#d100) |
+| <a id="b-d110"></a>**MetaMedQA** · 固定输入 | 在医学选择题中加入置信度判断，考查正确选项缺失时的反应 | 置信度校准、识别缺失选项和未知答案的召回率 | [Nature Communications 2025](https://doi.org/10.1038/s41467-024-55628-6) | [数据页](https://huggingface.co/datasets/maximegmd/MetaMedQA)<br>[数据·公开](DATASETS.md#d110)<br>[MedQA](DATASETS.md#d008) |
+| <a id="b-d111"></a>**HealthAdvice** · 固定输入 | 222 个患者咨询问题、四个聊天系统的 888 份答复，由医生评估风险 | 各类安全问题的发生率及医生间的一致性 | [npj Digital Medicine 2026](https://doi.org/10.1038/s41746-026-02428-5) | [仓库](https://github.com/rachellea/LLMPatientSafety)<br>[数据·公开](DATASETS.md#d111) |
+| <a id="b-d112"></a>**HealthContradict** · 固定输入 | 920 个健康问题，每例附立场相反的两份材料和有文献支持的答案 | 比较提供正确、错误及相互矛盾的材料时的答案变化 | [npj Digital Medicine 2026](https://doi.org/10.1038/s41746-025-02336-0) | [仓库](https://github.com/tinaboya/HealthContradict)<br>[数据·公开](DATASETS.md#d112) |
+| <a id="b-d117"></a>**MedFact** · 固定输入 | 将 1,321 个中文医学问题的回答拆为 7,409 条陈述，逐条核对证据 | 陈述级宏 F1、证据与结论的一致性 | [EMNLP 2025](https://aclanthology.org/2025.emnlp-main.1646/) | [仓库](https://github.com/AshleyChenNLP/MedFact)<br>[数据·受限](DATASETS.md#d117) |
+| <a id="b-d123"></a>**MedEinst** · 固定输入 | 49 种疾病的 5,383 对病例，每对通过改变鉴别要点使诊断发生变化 | 原病例答对后，变更证据仍沿用原诊断的比例 | [ACL 2026](https://aclanthology.org/2026.acl-long.1847/) | [仓库](https://github.com/zhui711/MedEinst)<br>[数据·公开](DATASETS.md#d123) |
+| <a id="b-d124"></a>**MedErrBench** · 固定输入 | 中文、英文和阿拉伯文医疗文本中的错误检测、定位与修正 | 各语言的检出率、错误定位和修正准确率 | [Findings ACL 2026](https://aclanthology.org/2026.findings-acl.573/) | [仓库](https://github.com/congboma/MedErrBench)<br>[数据·公开](DATASETS.md#d124) |
+| <a id="b-d127"></a>**MedSNIP-Bench** · 固定输入 | 将有上下文依赖的分句放在一起，由人工标注医学陈述的事实性 | 比较分句组与单条陈述的事实核查结果 | [EMNLP 2026](https://aclanthology.org/2026.emnlp-main.483/) | [仓库](https://github.com/mbzuai-nlp/MedSNIP)<br>[数据·公开](DATASETS.md#d127) |
+| <a id="b-d138"></a>**MedMAP** · 多任务 | 胸片与报告等三组多模态任务，研究对部分输入施加差分隐私保护时的表现 | 在相同隐私预算下比较各项预测结果 | [arXiv 2026 · 印度理工学院马德拉斯分校、Google DeepMind · 12-27](https://arxiv.org/abs/2612.43870v1) | [仓库](https://github.com/cerai-iitm/MedMAP)<br>[数据·混合](DATASETS.md#d138)<br>[MIMIC-CXR](DATASETS.md#cxr)<br>[MIMIC-CXR-JPG](DATASETS.md#jpg) |

@@ -19,9 +19,16 @@
 
 | 工作 | 首次提交 | 署名机构举例 | 新增评测角度 |
 | --- | --- | --- | --- |
+| [Auto-MD-bench](https://arxiv.org/pdf/2610.25069v1) | 2026-10-18 | 新加坡国立大学、浙江大学 | 区分度、校准误差和跨医院表现 |
+| [TrialDesignBench](https://arxiv.org/pdf/2611.12640v1) | 2026-11-09 | 宾夕法尼亚大学、MD 安德森癌症中心 | 区分试验类型，比较设计判断与专家意见 |
 | [WARD](https://arxiv.org/pdf/2611.29243v1) | 2026-11-22 | Carnegie Mellon University、清华大学 | 识别证据后能否及时更新患者状态并行动 |
 | [MedUIGym](https://arxiv.org/pdf/2611.30983v1) | 2026-11-23 | 浙江大学 | 图形界面操作和工具调用之间的能力差距 |
+| [MedDecide-Bench](https://arxiv.org/pdf/2611.39842v1) | 2026-11-29 | 佐治亚理工学院 | 准确率、概率校准和推理耗时 |
+| [DiagRare-Bench](https://arxiv.org/pdf/2612.01020v1) | 2026-12-01 | 佐治亚理工学院、埃默里大学 | 比较疾病患病率与个体证据对诊断排序的影响 |
 | [ClinTRACE](https://arxiv.org/pdf/2612.29148v1) | 2026-12-17 | University of Illinois Urbana-Champaign | 随证据积累修正临床判断 |
+| [MedMAP](https://arxiv.org/pdf/2612.43870v1) | 2026-12-27 | 印度理工学院马德拉斯分校、Google DeepMind | 在相同隐私预算下比较各项预测结果 |
+
+[TrialDesignBench](https://github.com/hanktang-research/TrialDesignBench) 在 NeurIPS 2026 的 WMHS 研讨会上报告，目录采用仓库第二版的试验数和参考方案。
 
 复查 NeurIPS 2026 会议目录后，[M4Bench](https://neurips.cc/virtual/2026/poster/139625) 与 [TrialAgentBench](https://neurips.cc/virtual/2026/poster/139604) 已按会议论文收录。
 
@@ -79,4 +86,57 @@ TITLE_ABS:benchmark* AND (TITLE_ABS:agent OR TITLE_ABS:agents) AND (TITLE:medica
 
 在 NeurIPS 2025、2026，ICLR 2026 和 ICML 2026 的会议目录中，按检查名称和任务检索。关键词包括 radiology、X-ray、ultrasound、pathology、fundus、endoscopy、dental、medical video、visual question answering 和 grounding。另从 ACL Anthology、Scientific Data、PhysioNet 追溯医学视频定位、放射影像问答、图注和报告评价数据。
 
-本轮增加 23 项。其中 19 项列在医学影像与视频，另有含视频试题的中医考试 TCM-Ladder、多来源儿童死因推断 CHAMPS 和两项医疗智能体研究。ReXVal 以放射科医生的错误标注为参照，检验报告评分方法。ROCOv2 提供配对的放射影像和图注。
+这次多模态补检增加 23 项。其中 19 项列在医学影像与视频，另有含视频试题的中医考试 TCM-Ladder、多来源儿童死因推断 CHAMPS 和两项医疗智能体研究。ReXVal 以放射科医生的错误标注为参照，检验报告评分方法。ROCOv2 提供配对的放射影像和图注。
+
+<a id="search3"></a>
+
+## 三轮独立补检（2026-12-29）
+
+各轮分别生成候选清单，再按论文、评测任务及数据来源与已有条目比对。下表的候选数按各库的去重规则统计，新增数只计首次列入临床目录的评测。
+
+| 来源 | 候选记录 | 新增 | 代表性工作 |
+| --- | ---: | ---: | --- |
+| Europe PMC | 451 | 14 | 指南依从性 AMEGA、模拟问诊 AMIE、超声解读 SonoBench |
+| ACL Anthology | 573 | 21 | 中文临床计算 CMedCalc-Bench、多图解读 MedMultiBench、病历操作 PhysAssistBench |
+| arXiv | 132 | 5 | 临床预测建模 Auto-MD-bench、罕见病鉴别诊断 DiagRare-Bench、多模态隐私保护 MedMAP |
+
+AMIE 的文字问诊和多模态问诊分别设计了考站与评分项目，分列两项。MultiMedQA 由 2025 年的 Med-PaLM 2 论文回溯到 [2023 年原论文](https://doi.org/10.1038/s41586-023-06291-2)，只计一次。OpenScholar 只收录生物医学子集 ScholarQA-Bio。
+
+### 第一轮　医学期刊和临床研究
+
+Europe PMC 下列四式均追加 `AND FIRST_PDATE:[2024-11-09 TO 2026-12-29]`，分别返回 262、169、12、20 条。优先按 DOI 去重，无 DOI 时用记录 ID。第四式补查以诊断和临床推理为题的研究。
+
+```text
+TITLE_ABS:(benchmark OR dataset) AND TITLE:("large language" OR "vision-language" OR "multimodal" OR "language models") AND (JOURNAL:"Nature Medicine" OR JOURNAL:"Nature" OR JOURNAL:"Nature Communications" OR JOURNAL:"npj Digital Medicine" OR JOURNAL:"NEJM AI" OR JOURNAL:"The Lancet Digital Health" OR JOURNAL:"JAMA" OR JOURNAL:"Scientific Data")
+
+TITLE:(benchmark* OR dataset*) AND TITLE:(radiology OR pathology OR surgery OR surgical OR diagnosis OR diagnostic OR reasoning OR "question answering" OR triage) AND TITLE_ABS:("language models" OR "VQA" OR "vision language" OR "LLM")
+
+TITLE_ABS:(benchmark OR evaluation) AND TITLE:(patient OR documentation OR decision OR summarization OR physician OR feedback) AND TITLE_ABS:("language model" OR "large language models") AND CITED:[40 TO 100000]
+
+(TITLE:(diagnostic OR diagnosis OR "clinical reasoning" OR "patient care" OR "primary care") AND TITLE_ABS:("language model" OR "language models" OR "conversational AI")) AND (JOURNAL:"Nature" OR JOURNAL:"Nature Medicine" OR JOURNAL:"NEJM AI" OR JOURNAL:"JAMA" OR JOURNAL:"JAMA Network Open")
+```
+
+[药物研发与医疗器械](RELATED.md)另用下式加同一日期限制，返回 84 条，选入 2 项。
+
+```text
+TITLE:(benchmark* OR challenge) AND TITLE:("drug discovery" OR "molecular generation" OR "prosthetic" OR "docking" OR "medical device" OR "surgical robot" OR "surgical video" OR "wearable" OR "molecular property")
+```
+
+### 第二轮　计算语言学会议论文
+
+从 [ACL Anthology 书目](https://aclanthology.org/anthology.bib.gz)中提取 2024–2026 年记录，去掉标题中的 BibTeX 花括号，不区分大小写。标题须同时匹配以下两行正则表达式，按论文页面网址去重。此次新增论文均发表于 2025 或 2026 年，Findings 单独标注。
+
+```text
+bench|evaluat|dataset|corpus|assess|testbed|challenge|shared task
+medical|clinical|health|patient|physician|radiolog|diagnos|hospital|surgic|EHR\b|patholog|doctor|pharma|medqa|mental health|counseling
+```
+
+### 第三轮　近期预印本
+
+下列两式均追加 `AND submittedDate:[202609290000 TO 202612292359]`，分别返回 118 和 37 条。按 arXiv 编号去重后，核对首版日期、署名单位与会议记录。五项中有一项为研讨会报告，详见上方预印本表。
+
+```text
+(ti:bench* OR ti:evaluat*) AND (ti:EHR OR ti:patient OR ti:diagnostic OR ti:physician OR ti:healthcare OR ti:clinical OR ti:medical)
+
+(ti:bench* OR ti:evaluat*) AND (ti:radiology OR ti:reasoning OR ti:pathology OR ti:video OR ti:imaging OR ti:surgical) AND (abs:clinical OR abs:medical)
+```
