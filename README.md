@@ -1,6 +1,6 @@
 # 医学大模型评测文献目录
 
-[评测目录](CATALOG.md) · [CSV 下载](benchmarks.csv) · [检索方法](METHODS.md) · [2024 年版](https://github.com/mesomer/Collection-of-healthcare-benchmark/blob/7f27181547b9f62e07a4303c7ea2e482c3d3eb0f/README.md)
+[评测目录](CATALOG.md) · [数据集及获取条件](DATASETS.md) · [CSV 下载](benchmarks.csv) · [检索方法](METHODS.md) · [2024 年版](https://github.com/mesomer/Collection-of-healthcare-benchmark/blob/7f27181547b9f62e07a4303c7ea2e482c3d3eb0f/README.md)
 
 截至 2026 年 12 月 29 日，共收录 100 项研究和数据资源，涵盖医学语言模型、多模态模型与医疗智能体的评测研究。目录主要按临床及研究任务编排，医学影像与视频、医学音频与生理信号按资料类型另列。同一份病例可以用来考查不同能力，查阅时可结合目录中的评测方式选择文献。
 
@@ -45,4 +45,4 @@ HealthBench 和 MediQ 都有多轮对话，模型能看到的病史却不同。H
 
 ## 更新目录
 
-编辑 [benchmarks.csv](benchmarks.csv) 后运行 `python3 build.py`。收录标准和检索日期见[检索记录](METHODS.md)。
+在 [benchmarks.csv](benchmarks.csv) 中登记评测，在 [datasets.csv](datasets.csv) 中以评测名称关联数据集。每项评测的主要数据记录以 d 加数字编号，关联评测首位填写该项名称。其他使用同一数据的评测以英文分号分隔。共用的原始数据库用英文简称编号。运行 `python3 build.py`。收录标准和检索日期见[检索记录](METHODS.md)。

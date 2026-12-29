@@ -1,7 +1,7 @@
 类别,名称,协议,评测内容,建议报告,来源,论文,资源类型,资源,引用数,引用记录,核对日期
-综合评测,MedHELM,多任务,37 项评估覆盖临床工作分类，部分任务依赖受限数据,各项任务得分及可评测的任务数,Nature Medicine 2026,https://doi.org/10.1038/s41591-025-04151-2,仓库·含受限数据,https://github.com/som-shahlab/medhelm,153,https://www.semanticscholar.org/paper/577837e229fda0b1bd0a5ad077740060080b6f63,2026-12-29
+综合评测,MedHELM,多任务,37 项评估覆盖临床工作分类，部分任务依赖受限数据,各项任务得分及可评测的任务数,Nature Medicine 2026,https://doi.org/10.1038/s41591-025-04151-2,仓库,https://github.com/som-shahlab/medhelm,153,https://www.semanticscholar.org/paper/577837e229fda0b1bd0a5ad077740060080b6f63,2026-12-29
 综合评测,Medmarks,多任务,30 个基准，含抽取、计算、开放推理,分列确定性评分与模型裁判结果,NeurIPS 2026,https://neurips.cc/virtual/2026/poster/139434,仓库,https://github.com/MedARC-AI/medmarks,,,2026-12-29
-综合评测,MedBench（Liu 等）,多任务,"中文，论文版 43 个专科、300,901 题，含公开和自建集",按版本报告客观题、生成与抽取结果,BDMA 2024,https://doi.org/10.26599/bdma.2024.9020044,项目页·平台,https://medbench.opencompass.org.cn/,,,2026-12-29
+综合评测,MedBench（Liu 等）,多任务,"中文，论文版 43 个专科、300,901 题，含公开和自建集",按版本报告客观题、生成与抽取结果,BDMA 2024,https://doi.org/10.26599/bdma.2024.9020044,项目页,https://medbench.opencompass.org.cn/,,,2026-12-29
 综合评测,CMB,多任务,中文 CMB-Exam 职业考试与 CMB-Clin 复杂病例,分别报告笔试成绩和病例分析成绩,NAACL 2024,https://aclanthology.org/2024.naacl-long.343/,仓库,https://github.com/FreedomIntelligence/CMB,,,2026-12-29
 综合评测,CliMedBench,多任务,"中文临床场景，33,735 题、14 项核心能力",正确性、幻觉与一致性,EMNLP 2024,https://aclanthology.org/2024.emnlp-main.480/,仓库,https://github.com/Optifine-TAT/CliMedBench,,,2026-12-29
 综合评测,MultiMedEval,多任务,23 个数据集，跨视觉问答、分类、报告生成等任务,固定子集与提示模板，分模态报告,MIDL 2024,https://proceedings.mlr.press/v250/royer24a.html,仓库,https://github.com/corentin-ryr/MultiMedEval,,,2026-12-29
@@ -16,27 +16,27 @@
 文献检索与循证问答,MIRAGE,检索,"汇集 5 套医学问答的 7,663 题，对比检索增强配置",固定生成器，对比无检索与不同语料库,Findings ACL 2024,https://aclanthology.org/2024.findings-acl.372/,仓库,https://github.com/Teddy-XiongGZ/MIRAGE,839,https://www.semanticscholar.org/paper/b798cf6af813638fab09a8af6ad0f3df6c241485,2026-12-29
 文献检索与循证问答,M3Retrieve,检索,跨医学领域的多模态检索,按查询和目标模态报告 Recall@k,EMNLP 2025,https://aclanthology.org/2025.emnlp-main.771/,仓库,https://github.com/AkashGhosh/M3Retrieve,,,2026-12-29
 文献检索与循证问答,MedHEB,检索,54 个数据集，107 项异构临床证据检索任务,同分布和跨分布检索结果，按证据粒度比较,NeurIPS 2026,https://neurips.cc/virtual/2026/poster/139097,仓库,https://github.com/ziz-797/MedHEB,,,2026-12-29
-病历分析与临床信息提取,CLUE（临床版）,多任务,6 项任务，含出院记录问答、编码、摘要和推断，部分基于 MIMIC,分别报告编码 F1、摘要质量、长文准确率,GEM Workshop 2025,https://aclanthology.org/2025.gem-1.5/,仓库·含受限数据,https://github.com/TIO-IKIM/CLUE,,,2026-12-29
-病历分析与临床信息提取,BRIDGE,多任务,9 种语言、59 个来源、87 项任务，链接为开放子集,各语言、数据来源和任务的成绩,Nature Biomedical Engineering 2026,https://doi.org/10.1038/s41551-026-01719-2,数据页·部分公开,https://huggingface.co/datasets/YLab-Open/BRIDGE-Open,,,2026-12-29
-病历分析与临床信息提取,DRAGON,固定输入,"荷兰 5 个中心的 28,824 份报告，28 项临床 NLP 任务",以挑战赛协议分任务评分,npj Digital Medicine 2025,https://doi.org/10.1038/s41746-025-01626-x,仓库·平台,https://github.com/DIAGNijmegen/dragon_eval,,,2026-12-29
+病历分析与临床信息提取,CLUE（临床版）,多任务,6 项任务，含出院记录问答、编码、摘要和推断，部分基于 MIMIC,分别报告编码 F1、摘要质量、长文准确率,GEM Workshop 2025,https://aclanthology.org/2025.gem-1.5/,仓库,https://github.com/TIO-IKIM/CLUE,,,2026-12-29
+病历分析与临床信息提取,BRIDGE,多任务,9 种语言、59 个来源、87 项任务，仅列 BRIDGE-Open 子集，需登录并申请访问,各语言、数据来源和任务的成绩,Nature Biomedical Engineering 2026,https://doi.org/10.1038/s41551-026-01719-2,数据页,https://huggingface.co/datasets/YLab-Open/BRIDGE-Open,,,2026-12-29
+病历分析与临床信息提取,DRAGON,固定输入,"荷兰 5 个中心的 28,824 份报告，28 项临床 NLP 任务",以挑战赛协议分任务评分,npj Digital Medicine 2025,https://doi.org/10.1038/s41746-025-01626-x,仓库,https://github.com/DIAGNijmegen/dragon_eval,,,2026-12-29
 病历分析与临床信息提取,CBLUE,固定输入,中文实体、关系、术语标准化等 8 项任务,按任务报告 F1 或准确率,ACL 2022,https://aclanthology.org/2022.acl-long.544/,仓库,https://github.com/CBLUEbenchmark/CBLUE,,,2026-12-29
 病历分析与临床信息提取,MedOdyssey,固定输入,10 个数据集，最长 200K token 医学上下文,比较不同篇幅、证据位置和任务的表现,Findings NAACL 2025,https://aclanthology.org/2025.findings-naacl.3/,仓库,https://github.com/JOHNNY-fans/MedOdyssey,,,2026-12-29
-病历分析与临床信息提取,EHRNote-ChatQA,多轮问答,MIMIC-IV 出院小结，967 组患者级多轮样本，每组 1–5 份记录,分别验证答案与支持证据,NeurIPS 2026,https://neurips.cc/virtual/2026/poster/139551,仓库·含受限数据,https://github.com/ji-youn-kim/EHRNote-ChatQA,,,2026-12-29
+病历分析与临床信息提取,EHRNote-ChatQA,多轮问答,MIMIC-IV 出院小结，967 组患者级多轮样本，每组 1–5 份记录,分别验证答案与支持证据,NeurIPS 2026,https://neurips.cc/virtual/2026/poster/139551,仓库,https://github.com/ji-youn-kim/EHRNote-ChatQA,,,2026-12-29
 病历分析与临床信息提取,EHR-ChatQA,工具调用,向模拟用户澄清需求、核对数据库中的实际取值并执行 SQL,分别统计追加条件和更改查询目标后的执行正确率,ICLR 2026,https://iclr.cc/virtual/2026/poster/10008072,仓库,https://github.com/glee4810/EHR-ChatQA,,,2026-12-29
-病历分析与临床信息提取,M4Bench,工具调用,MIMIC-IV 和 eICU 上 28 个临床变量推导任务、15 个任务族,比较不同详略的变量定义对计算结果的影响,NeurIPS 2026,https://neurips.cc/virtual/2026/poster/139625,仓库·含受限数据,https://github.com/hannesill/m4,,,2026-12-29
+病历分析与临床信息提取,M4Bench,工具调用,MIMIC-IV 和 eICU 上 28 个临床变量推导任务、15 个任务族,比较不同详略的变量定义对计算结果的影响,NeurIPS 2026,https://neurips.cc/virtual/2026/poster/139625,仓库,https://github.com/hannesill/m4,,,2026-12-29
 诊断与治疗决策,MedCalc-Bench,固定输入,55 种临床计算器，逾千条人工审核样例,按数值容差评分，另查变量、单位与公式,NeurIPS 2024,https://proceedings.neurips.cc/paper_files/paper/2024/hash/99e81750f3fdfcaf9613db2dbf4bd623-Abstract-Datasets_and_Benchmarks_Track.html,仓库,https://github.com/ncbi-nlp/MedCalc-Bench,,,2026-12-29
 诊断与治疗决策,DiagnosisArena,固定输入,"1,113 组病例与诊断，覆盖 28 个专科",诊断匹配，按专科和病例时间分层,Findings ACL 2026,https://aclanthology.org/2026.findings-acl.151/,仓库,https://github.com/SPIRAL-MED/DiagnosisArena,,,2026-12-29
 诊断与治疗决策,LiveClin,固定输入,"论文版 1,407 份病例、6,605 题，覆盖多阶段诊疗",逐题与整例正确率，记录题库截止日期,ICLR 2026,https://iclr.cc/virtual/2026/poster/10010725,仓库,https://github.com/AQ-MedAI/LiveClin,,,2026-12-29
 诊断与治疗决策,GPBench,固定输入,以全科医生实际职责组织临床胜任力评测,各项全科诊疗能力的得分,Nature Communications 2026,https://doi.org/10.1038/s41467-026-71622-6,仓库,https://github.com/AIPrimaryCare/gpbench_code,,,2026-12-29
 诊断与治疗决策,ClinicalBench,固定输入,结构化临床预测，比较通用、医学模型与传统机器学习,同一划分比较区分度与校准,KDD 2026,https://doi.org/10.1145/3770855.3818831,项目页,https://clinicalbench.github.io/,,,2026-12-29
 诊断与治疗决策,LLMEval-Med,固定输入,"2,996 道来自临床实践的问题，医生参与验证",分别核查自动评分和医生判断,Findings EMNLP 2025,https://aclanthology.org/2025.findings-emnlp.263/,仓库,https://github.com/llmeval/LLMEval-Med,,,2026-12-29
-诊断与治疗决策,MIMIC-CDM,模拟交互,"2,400 例真实患者记录、4 类腹部疾病，主动获取检查信息",诊断、治疗、指南依从性与多余检查,Nature Medicine 2024,https://doi.org/10.1038/s41591-024-03097-1,仓库·含受限数据,https://github.com/paulhager/MIMIC-Clinical-Decision-Making-Framework,,,2026-12-29
-诊断与治疗决策,LongMedBench,纵向病例,335 名患者的 MIMIC-IV 跨住院记录，模拟多次就诊与长期记忆,按就诊跨度评估信息保留及决策变化,MICCAI 2026,https://doi.org/10.1007/978-3-032-38470-6_15,仓库·含受限数据,https://github.com/C-1995-O1-HALE-POPP/LongMedBench,,,2026-12-29
+诊断与治疗决策,MIMIC-CDM,模拟交互,"2,400 例真实患者记录、4 类腹部疾病，主动获取检查信息",诊断、治疗、指南依从性与多余检查,Nature Medicine 2024,https://doi.org/10.1038/s41591-024-03097-1,仓库,https://github.com/paulhager/MIMIC-Clinical-Decision-Making-Framework,,,2026-12-29
+诊断与治疗决策,LongMedBench,纵向病例,335 名患者的 MIMIC-IV 跨住院记录，模拟多次就诊与长期记忆,按就诊跨度评估信息保留及决策变化,MICCAI 2026,https://doi.org/10.1007/978-3-032-38470-6_15,仓库,https://github.com/C-1995-O1-HALE-POPP/LongMedBench,,,2026-12-29
 诊断与治疗决策,MTBBench,纵向病例,模拟分子肿瘤委员会，按时间整合影像、检验及基因组信息,逐阶段核对诊断与预后判断,NeurIPS 2025,https://neurips.cc/virtual/2025/poster/121563,仓库,https://github.com/bunnelab/MTBBench,,,2026-12-29
 诊断与治疗决策,DDx-TRACE,模拟交互,211 例神经影像病例，在检查结果尚不完整时逐步更新鉴别诊断,观察过早定论、置信度更新与检查成本,NeurIPS 2026,https://neurips.cc/virtual/2026/poster/139550,仓库,https://github.com/JakobShen/DDx-TRACE,,,2026-12-29
 诊断与治疗决策,WARD,纵向病例、模拟交互,"40 条纵向病程、240 个检查点、4,560 项任务，另有工具调用任务",区分证据识别、病情判断和处置错误,arXiv 2026 · 清华大学、CMU 等 · 11-22,https://arxiv.org/abs/2611.29243,仓库,https://github.com/Dingsuper-creator/WARD,,,2026-12-29
-诊断与治疗决策,ClinTRACE,纵向病例,"1,464 个公开病例、84,044 个推理步骤，另留 184 例非公开评测",逐阶段核对鉴别诊断和下一步处置建议,arXiv 2026 · UIUC 等 · 12-17,https://arxiv.org/abs/2612.29148,项目页·部分公开,https://fairhealth.github.io/clintrace/,,,2026-12-29
-诊断与治疗决策,CHAMPS 死因推断,固定输入,南亚及撒哈拉以南非洲九国儿童死亡资料，包括照护者叙述、问卷与死后检查,逐项加入不同来源的资料，比较各类死因的识别率,NeurIPS 2026,https://neurips.cc/virtual/2026/poster/139715,仓库·含受限数据,https://github.com/uw-codaproject/champs-cod-benchmark,,,2026-12-29
+诊断与治疗决策,ClinTRACE,纵向病例,"1,464 个 VMR 病例、84,044 个推理步骤，另留 184 例非公开评测",逐阶段核对鉴别诊断和下一步处置建议,arXiv 2026 · UIUC 等 · 12-17,https://arxiv.org/abs/2612.29148,项目页,https://fairhealth.github.io/clintrace/,,,2026-12-29
+诊断与治疗决策,CHAMPS 死因推断,固定输入,南亚及撒哈拉以南非洲九国儿童死亡资料，包括照护者叙述、问卷与死后检查,逐项加入不同来源的资料，比较各类死因的识别率,NeurIPS 2026,https://neurips.cc/virtual/2026/poster/139715,仓库,https://github.com/uw-codaproject/champs-cod-benchmark,,,2026-12-29
 问诊与临床技能考核,MedQA-CS,固定输入,模拟客观结构化临床考试，分别扮演医学生和考官,考站技能得分与考官一致性,EACL 2026,https://aclanthology.org/2026.eacl-long.292/,仓库,https://github.com/bio-nlp/MedQA-CS,,,2026-12-29
 问诊与临床技能考核,CRAFT-MD,模拟交互,12 个专科，将病历摘要转为模拟患者对话,配对比较完整病史与自行问诊的诊断差距,Nature Medicine 2025,https://doi.org/10.1038/s41591-024-03328-5,仓库,https://github.com/rajpurkarlab/craft-md,330,https://www.semanticscholar.org/paper/597f3cc7c41ba1da58624f79771b26a5fd8de1ba,2026-12-29
 问诊与临床技能考核,MediQ,模拟交互,初始信息不足，选择追问或作答,诊断准确率与追问轮数的关系,NeurIPS 2024,https://proceedings.neurips.cc/paper_files/paper/2024/hash/32b80425554e081204e5988ab1c97e9a-Abstract-Conference.html,仓库,https://github.com/stellalisy/mediQ,284,https://www.semanticscholar.org/paper/2a9a2e0e3cc82e8277d9daf824ac5ea6d6584b6f,2026-12-29
@@ -51,10 +51,10 @@
 健康咨询与患者教育,HELPMed,随机对照试验,"1,298 名参与者在 10 个场景下使用或不使用模型辅助",参与者能否识别疾病并判断就医紧迫性,Nature Medicine 2026,https://doi.org/10.1038/s41591-025-04074-y,仓库,https://github.com/am-bean/HELPMed,,,2026-12-29
 健康咨询与患者教育,DischargeSim,模拟交互,模拟出院后患者教育，考察个性化解释,患者理解程度、关键信息遗漏与沟通成本,EMNLP 2025,https://aclanthology.org/2025.emnlp-main.546/,仓库,https://github.com/michaels6060/DischargeSim,,,2026-12-29
 健康咨询与患者教育,CounselBench,多任务,"100 名精神卫生专业人员参与，含 2,000 条专家评估及对抗压力测试",高危情境的识别与心理支持是否恰当,ICLR 2026,https://iclr.cc/virtual/2026/poster/10011208,仓库,https://github.com/llm-eval-mental-health/CounselBench,,,2026-12-29
-医疗智能体,MedAgentGym,工具调用,12 类真实生物医学数据分析场景，沙箱内编写并运行代码,执行结果正确率、重试与资源消耗,ICLR 2026,https://iclr.cc/virtual/2026/poster/10007894,仓库·含受限数据,https://github.com/wshi83/MedAgentGym,,,2026-12-29
+医疗智能体,MedAgentGym,工具调用,12 类真实生物医学数据分析场景，沙箱内编写并运行代码,执行结果正确率、重试与资源消耗,ICLR 2026,https://iclr.cc/virtual/2026/poster/10007894,仓库,https://github.com/wshi83/MedAgentGym,,,2026-12-29
 医疗智能体,MedAgentBench,工具调用,虚拟 FHIR 病历，100 名患者、10 类共 300 个任务，含查询与写入,区分读写成功率，复核患者、剂量与多余写入,NEJM AI 2025,https://doi.org/10.1056/AIdbp2500144,仓库,https://github.com/stanfordmlgroup/MedAgentBench,194,https://www.semanticscholar.org/paper/7407f752cf650dbe0a7714d6eb9b8d584e73587a,2026-12-29
 医疗智能体,MedAgentBench v2,工具调用,新增 300 项多步任务，引入工具改造和失败记忆实验,新旧任务分别计分，测试病例之间清空记忆,PSB 2026,https://doi.org/10.1142/9789819824755_0025,仓库,https://github.com/ericoericochen/medagentbenchv2,,,2026-12-29
-医疗智能体,MedAgentBoard,多任务,问答、通俗摘要、病历预测及流程自动化，比较单模型、多智能体与传统方法,相同预算下的任务得分与耗时,NeurIPS 2025,https://neurips.cc/virtual/2025/poster/121792,项目页·含受限数据,https://medagentboard.netlify.app/,,,2026-12-29
+医疗智能体,MedAgentBoard,多任务,问答、通俗摘要、病历预测及流程自动化，比较单模型、多智能体与传统方法,相同预算下的任务得分与耗时,NeurIPS 2025,https://neurips.cc/virtual/2025/poster/121792,项目页,https://medagentboard.netlify.app/,,,2026-12-29
 医疗智能体,MedicalAgentsBench,多智能体对照,862 道复杂临床问题，比较模型内部推理和外部多智能体协作,同一基础模型单独作答与协作作答的分差,Patterns 2026,https://doi.org/10.1016/j.patter.2026.101610,仓库,https://github.com/gersteinlab/MedicalAgentsBench,,,2026-12-29
 医疗智能体,MedMemoryBench,纵向病例,"约 2,000 次模拟会话、1.6 万轮对话，在交谈过程中测试记忆",既往信息的回忆和更新、患者资料混淆率,NeurIPS 2026,https://neurips.cc/virtual/2026/poster/139145,仓库,https://github.com/AQ-MedAI/MedMemoryBench,,,2026-12-29
 医疗智能体,MedEvoEval,模拟交互,模拟门诊，按检查项目提供结果，评估前次病例对后续决策的影响,比较是否保留既往经验对诊疗过程及结果的影响,NeurIPS 2026,https://neurips.cc/virtual/2026/poster/139548,仓库,https://github.com/huihuihenqiang/MedEvoEval,,,2026-12-29
@@ -73,8 +73,8 @@
 医学影像与视频,ROCOv2,固定输入,"从开放获取论文中整理的 79,789 张放射影像，附图注和医学概念",图注中的医学概念召回率，按检查类型比较,Scientific Data 2024,https://doi.org/10.1038/s41597-024-03496-6,数据页,https://doi.org/10.5281/zenodo.10821435,,,2026-12-29
 医学影像与视频,ReXVal,专家评分,6 名放射科医生对胸片报告中的 6 类错误作标注，评估对象为报告文本,自动评分与专家标注的有临床意义的错误数量之间的相关性,PhysioNet 2023,https://doi.org/10.13026/2fp8-qr71,数据页·含受限数据,https://physionet.org/content/rexval-dataset/1.0.0/,,,2026-12-29
 医学影像与视频,MedVidQA,固定输入,根据文字问题，在医学教学视频中找出可回答该问题的片段,预测片段与参考片段的时间交并比,BioNLP Workshop 2022,https://aclanthology.org/2022.bionlp-1.25/,项目页,https://medvidqa.github.io/,,,2026-12-29
-医学影像与视频,CXReasonBench,固定输入,"1,200 个胸片病例，18,988 对问答涉及解剖标志、测量和诊断阈值",区分定位、测量和应用诊断标准时的错误,NeurIPS 2025,https://neurips.cc/virtual/2025/poster/121386,仓库·含受限数据,https://github.com/ttumyche/CXReasonBench,,,2026-12-29
-医学影像与视频,CXR-QBA,固定输入,"从 MIMIC-CXR 构建约 4,200 万对问答，答案附影像区域标注",比较答案正确率和病变定位准确度,ICLR 2026,https://iclr.cc/virtual/2026/poster/10009998,仓库·含受限数据,https://github.com/philip-mueller/mimic-ext-cxr-qba,,,2026-12-29
+医学影像与视频,CXReasonBench,固定输入,"1,200 个胸片病例，18,988 对问答涉及解剖标志、测量和诊断阈值",区分定位、测量和应用诊断标准时的错误,NeurIPS 2025,https://neurips.cc/virtual/2025/poster/121386,仓库,https://github.com/ttumyche/CXReasonBench,,,2026-12-29
+医学影像与视频,CXR-QBA,固定输入,"从 MIMIC-CXR 构建约 4,200 万对问答，答案附影像区域标注",比较答案正确率和病变定位准确度,ICLR 2026,https://iclr.cc/virtual/2026/poster/10009998,仓库,https://github.com/philip-mueller/mimic-ext-cxr-qba,,,2026-12-29
 医学影像与视频,MMOral-Bench,固定输入,牙科全景片判读，涵盖五个诊断维度,按牙位、病变类型比较判读结果,NeurIPS 2025,https://neurips.cc/virtual/2025/poster/121469,仓库,https://github.com/isjinghao/OralGPT,,,2026-12-29
 医学影像与视频,U2-BENCH,固定输入,"7,241 例超声检查，涉及 15 个解剖部位、50 种应用场景",分部位比较图像分类和超声报告质量,ICLR 2026,https://iclr.cc/virtual/2026/poster/10007874,数据页,https://huggingface.co/datasets/DolphinAI/u2-bench,,,2026-12-29
 医学影像与视频,Fetal-Gauge,固定输入,超过 4.2 万张胎儿超声图像、9.3 万对问答,标准切面识别率、解剖结构辨认错误,ICLR 2026,https://iclr.cc/virtual/2026/poster/10011051,仓库,https://github.com/BioMedIA-MBZUAI/FETAL-GAUGE,,,2026-12-29
