@@ -2,7 +2,7 @@
 
 [评测目录](CATALOG.md) · [CSV 下载](benchmarks.csv) · [检索方法](METHODS.md) · [2024 年版](https://github.com/mesomer/Collection-of-healthcare-benchmark/blob/7f27181547b9f62e07a4303c7ea2e482c3d3eb0f/README.md)
 
-本目录收录医学语言模型、多模态模型与医疗智能体的评测研究。目录主要按临床及研究任务编排，医学影像、医学音频与生理信号按资料类型另列。同一份病例可以用来考查不同能力，查阅时可结合目录中的评测方式选择文献。
+截至 2026 年 12 月 29 日，共收录 100 项研究和数据资源，涵盖医学语言模型、多模态模型与医疗智能体的评测研究。目录主要按临床及研究任务编排，医学影像与视频、医学音频与生理信号按资料类型另列。同一份病例可以用来考查不同能力，查阅时可结合目录中的评测方式选择文献。
 
 | 研究方向 | 代表性工作 |
 | --- | --- |
@@ -14,9 +14,15 @@
 | [问诊与临床技能考核](CATALOG.md#g6) | CRAFT-MD、MediQ、AgentClinic |
 | [健康咨询与患者教育](CATALOG.md#g7) | HealthBench、DischargeSim、HELPMed |
 | [医疗智能体](CATALOG.md#g8) | MedAgentBench、MedAgentBoard、MedUIGym |
-| [医学影像](CATALOG.md#g9) | GMAI-MMBench、OmniMedVQA、MedFlowBench |
+| [医学影像与视频](CATALOG.md#g9) | GMAI-MMBench、EndoSCOP-V、MedFlowBench |
 | [医学音频与生理信号](CATALOG.md#g10) | MedMosaic、HEARTS |
 | [医疗安全与偏倚](CATALOG.md#g11) | MEDEC、CSEDB、CLINIC |
+
+## 医学影像与视频
+
+放射影像问答研究常用 VQA-RAD 和 SLAKE。若需要核对答案所指的病灶，可选带有位置标注的 CXR-QBA。可用 ReXVal 检验自动评分能否反映放射科医生标出的、有临床意义的错误数量。
+
+视频研究中，MedVidQA 要求找出教学视频中回答问题的时间段。EndoSCOP-V 围绕消化内镜视频连续提问，后续问题会给出此前的参考答案。
 
 ## 如何比较问诊研究
 

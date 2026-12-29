@@ -7,14 +7,14 @@
 资源栏链接至代码库、数据页或项目主页。部分数据须另行申请，使用前请核对许可。“待核”表示暂未确认资源地址。
 
 - [综合评测](#g1)（7）
-- [医学考试](#g2)（5）
+- [医学考试](#g2)（6）
 - [文献检索与循证问答](#g3)（4）
 - [病历分析与临床信息提取](#g4)（8）
-- [诊断与治疗决策](#g5)（12）
+- [诊断与治疗决策](#g5)（13）
 - [问诊与临床技能考核](#g6)（8）
 - [健康咨询与患者教育](#g7)（6）
-- [医疗智能体](#g8)（10）
-- [医学影像](#g9)（5）
+- [医疗智能体](#g8)（12）
+- [医学影像与视频](#g9)（24）
 - [医学音频与生理信号](#g10)（3）
 - [医疗安全与偏倚](#g11)（9）
 
@@ -43,6 +43,7 @@
 | **MMedBench** · 固定输入 | 6 种语言的医学选择题及答案解释 | 各语种的正确率和答案解释质量 | [Nature Communications 2024](https://doi.org/10.1038/s41467-024-52417-z) | [数据页](https://huggingface.co/datasets/Henrychur/MMedBench) |
 | **AfriMed-QA** · 固定输入 | 非洲多国医学院参与，论文约 1.5 万题，含开放题 | 按地区、题型与专科比较 | [ACL 2025](https://aclanthology.org/2025.acl-long.96/) | [数据页](https://huggingface.co/datasets/intronhealth/afrimedqa_v2) |
 | **MedXpertQA** · 固定输入 | 4,460 道专家级问题，含纯文本题和图文题 | 文本题、图文题和推理子集的正确率 | [ICML 2025](https://icml.cc/virtual/2025/poster/45718) · [引 335](https://www.semanticscholar.org/paper/ccf92ec10b578411bb0c4950fc4e747bed31c17d) | [仓库](https://github.com/TsinghuaC3I/MedXpertQA) |
+| **TCM-Ladder** · 固定输入 | 中医基础、诊断、方剂及临床各科，逾 5.2 万题，含文字、图像和视频 | 按学科和题型比较，单列含图像或视频的试题 | [NeurIPS 2025](https://neurips.cc/virtual/2025/poster/121579) | [仓库](https://github.com/orangeshushu/TCM-Ladder) |
 
 <a id="g3"></a>
 
@@ -68,7 +69,7 @@
 | **MedOdyssey** · 固定输入 | 10 个数据集，最长 200K token 医学上下文 | 比较不同篇幅、证据位置和任务的表现 | [Findings NAACL 2025](https://aclanthology.org/2025.findings-naacl.3/) | [仓库](https://github.com/JOHNNY-fans/MedOdyssey) |
 | **EHRNote-ChatQA** · 多轮问答 | MIMIC-IV 出院小结，967 组患者级多轮样本，每组 1–5 份记录 | 分别验证答案与支持证据 | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139551) | [仓库·含受限数据](https://github.com/ji-youn-kim/EHRNote-ChatQA) |
 | **EHR-ChatQA** · 工具调用 | 向模拟用户澄清需求、核对数据库中的实际取值并执行 SQL | 分别统计追加条件和更改查询目标后的执行正确率 | [ICLR 2026](https://iclr.cc/virtual/2026/poster/10008072) | [仓库](https://github.com/glee4810/EHR-ChatQA) |
-| **M4Bench** · 工具调用 | MIMIC-IV 和 eICU 上 28 个临床变量推导任务、15 个任务族 | 比较不同详略的变量定义对计算结果的影响 | [arXiv 2026 · MIT 等 · 10-27](https://arxiv.org/abs/2610.37459) | [仓库·含受限数据](https://github.com/hannesill/m4) |
+| **M4Bench** · 工具调用 | MIMIC-IV 和 eICU 上 28 个临床变量推导任务、15 个任务族 | 比较不同详略的变量定义对计算结果的影响 | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139625) | [仓库·含受限数据](https://github.com/hannesill/m4) |
 
 <a id="g5"></a>
 
@@ -88,6 +89,7 @@
 | **DDx-TRACE** · 模拟交互 | 211 例神经影像病例，在检查结果尚不完整时逐步更新鉴别诊断 | 观察过早定论、置信度更新与检查成本 | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139550) | [仓库](https://github.com/JakobShen/DDx-TRACE) |
 | **WARD** · 纵向病例、模拟交互 | 40 条纵向病程、240 个检查点、4,560 项任务，另有工具调用任务 | 区分证据识别、病情判断和处置错误 | [arXiv 2026 · 清华大学、CMU 等 · 11-22](https://arxiv.org/abs/2611.29243) | [仓库](https://github.com/Dingsuper-creator/WARD) |
 | **ClinTRACE** · 纵向病例 | 1,464 个公开病例、84,044 个推理步骤，另留 184 例非公开评测 | 逐阶段核对鉴别诊断和下一步处置建议 | [arXiv 2026 · UIUC 等 · 12-17](https://arxiv.org/abs/2612.29148) | [项目页·部分公开](https://fairhealth.github.io/clintrace/) |
+| **CHAMPS 死因推断** · 固定输入 | 南亚及撒哈拉以南非洲九国儿童死亡资料，包括照护者叙述、问卷与死后检查 | 逐项加入不同来源的资料，比较各类死因的识别率 | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139715) | [仓库·含受限数据](https://github.com/uw-codaproject/champs-cod-benchmark) |
 
 <a id="g6"></a>
 
@@ -132,11 +134,13 @@
 | **MedEvoEval** · 模拟交互 | 模拟门诊，按检查项目提供结果，评估前次病例对后续决策的影响 | 比较是否保留既往经验对诊疗过程及结果的影响 | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139548) | [仓库](https://github.com/huihuihenqiang/MedEvoEval) |
 | **REAL-MED** · 工作模拟 | 405 项专家设计的临床支持、患者管理、药事等工作 | 工作成果能否直接使用，有无遗漏 | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139773) | 待核 |
 | **MedUIGym** · 工具调用 | 17 个来源、15,739 个任务，使用病历截图和键鼠操作 | 比较同一任务用图形界面和直接调用工具的成功率 | [arXiv 2026 · 浙江大学 · 11-23](https://arxiv.org/abs/2611.30983) | [仓库](https://github.com/yitong-qiao/MedUIGym) |
-| **TrialAgentBench** · 工作模拟 | 近 3,500 个任务，覆盖单项临床试验分析至多阶段开发决策 | 按任务复杂度和错误后果分层 | [arXiv 2026 · 牛津大学 · 11-23](https://arxiv.org/abs/2611.30916) | [仓库](https://github.com/BradSegal/TrialAgentBench) |
+| **TrialAgentBench** · 工作模拟 | 近 3,500 个任务，覆盖单项临床试验分析至多阶段开发决策 | 按任务复杂度和错误后果分层 | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139604) | [仓库](https://github.com/BradSegal/TrialAgentBench) |
+| **PhysicianBench** · 工具调用 | 将全科与专科会诊改编为 100 项电子病历任务，设 670 个评分点 | 整例完成率及处方、文书等环节的错误率 | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139788) | [项目页](https://healthrex.github.io/PhysicianBench/) |
+| **χ-Bench** · 模拟交互 | 在 20 个模拟应用中申请医保预授权、审核医疗服务使用情况并协调患者照护 | 流程完成率、违反保险规定及交接遗漏的次数 | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139361) | [仓库](https://github.com/actava-ai/chi-bench) |
 
 <a id="g9"></a>
 
-## 医学影像
+## 医学影像与视频
 
 | 名称 · 评测方式 | 评测内容 | 指标与比较方法 | 论文与引用 | 资源 |
 | --- | --- | --- | --- | --- |
@@ -145,6 +149,25 @@
 | **OmniMedVQA** · 固定输入 | 73 个数据集、12 种模态，127,995 个图像问答对 | 模态识别、部位识别、病变判断与分级的正确率 | [CVPR 2024](https://openaccess.thecvf.com/content/CVPR2024/html/Hu_OmniMedVQA_A_New_Large-Scale_Comprehensive_Evaluation_Benchmark_for_Medical_LVLM_CVPR_2024_paper.html) | [数据页](https://huggingface.co/datasets/foreverbeliever/OmniMedVQA) |
 | **ChestAgentBench** · 固定输入 | MedRAX 论文中的 2,500 个胸片问题，覆盖 7 类 | 各类问题的正确率及停用工具后的变化 | [ICML 2025](https://icml.cc/virtual/2025/poster/45678) | [仓库](https://github.com/bowang-lab/MedRAX) |
 | **DrVD-Bench** · 固定输入 | 7,789 个图文问题，按医生影像诊断过程拆解 | 影像征象识别与临床判断的准确性 | [NeurIPS 2025](https://neurips.cc/virtual/2025/poster/121523) | [数据页](https://huggingface.co/datasets/jerry1565/DrVD-Bench) |
+| **VQA-RAD** · 固定输入 | 临床人员根据放射影像提出问题并撰写参考答案 | 开放题和封闭题的正确率 | [Scientific Data 2018](https://doi.org/10.1038/sdata.2018.251) | [数据页](https://osf.io/89kps/) |
+| **SLAKE** · 固定输入 | 642 张放射影像，14,028 对中英文问答，附区域标注与知识图谱 | 比较仅凭图像即可回答的问题与需要医学知识的问题 | [ISBI 2021](https://www.med-vqa.com/slake/) | [数据页](https://huggingface.co/datasets/BoKelvin/SLAKE) |
+| **ROCOv2** · 固定输入 | 从开放获取论文中整理的 79,789 张放射影像，附图注和医学概念 | 图注中的医学概念召回率，按检查类型比较 | [Scientific Data 2024](https://doi.org/10.1038/s41597-024-03496-6) | [数据页](https://doi.org/10.5281/zenodo.10821435) |
+| **ReXVal** · 专家评分 | 6 名放射科医生对胸片报告中的 6 类错误作标注，评估对象为报告文本 | 自动评分与专家标注的有临床意义的错误数量之间的相关性 | [PhysioNet 2023](https://doi.org/10.13026/2fp8-qr71) | [数据页·含受限数据](https://physionet.org/content/rexval-dataset/1.0.0/) |
+| **MedVidQA** · 固定输入 | 根据文字问题，在医学教学视频中找出可回答该问题的片段 | 预测片段与参考片段的时间交并比 | [BioNLP Workshop 2022](https://aclanthology.org/2022.bionlp-1.25/) | [项目页](https://medvidqa.github.io/) |
+| **CXReasonBench** · 固定输入 | 1,200 个胸片病例，18,988 对问答涉及解剖标志、测量和诊断阈值 | 区分定位、测量和应用诊断标准时的错误 | [NeurIPS 2025](https://neurips.cc/virtual/2025/poster/121386) | [仓库·含受限数据](https://github.com/ttumyche/CXReasonBench) |
+| **CXR-QBA** · 固定输入 | 从 MIMIC-CXR 构建约 4,200 万对问答，答案附影像区域标注 | 比较答案正确率和病变定位准确度 | [ICLR 2026](https://iclr.cc/virtual/2026/poster/10009998) | [仓库·含受限数据](https://github.com/philip-mueller/mimic-ext-cxr-qba) |
+| **MMOral-Bench** · 固定输入 | 牙科全景片判读，涵盖五个诊断维度 | 按牙位、病变类型比较判读结果 | [NeurIPS 2025](https://neurips.cc/virtual/2025/poster/121469) | [仓库](https://github.com/isjinghao/OralGPT) |
+| **U2-BENCH** · 固定输入 | 7,241 例超声检查，涉及 15 个解剖部位、50 种应用场景 | 分部位比较图像分类和超声报告质量 | [ICLR 2026](https://iclr.cc/virtual/2026/poster/10007874) | [数据页](https://huggingface.co/datasets/DolphinAI/u2-bench) |
+| **Fetal-Gauge** · 固定输入 | 超过 4.2 万张胎儿超声图像、9.3 万对问答 | 标准切面识别率、解剖结构辨认错误 | [ICLR 2026](https://iclr.cc/virtual/2026/poster/10011051) | [仓库](https://github.com/BioMedIA-MBZUAI/FETAL-GAUGE) |
+| **EndoBench** · 固定输入 | 内镜图像问答，6,832 对问答涵盖 12 项临床任务 | 不同内镜检查和任务的正确率 | [NeurIPS 2025](https://neurips.cc/virtual/2025/poster/121546) | [仓库](https://github.com/CUHK-AIM-Group/EndoBench) |
+| **EndoSCOP-V** · 多轮问答 | 根据 1,307 段消化内镜视频和结构化报告编制 20,274 轮问答 | 病变识别、定位和分级的逐轮正确率 | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/138889) | [仓库](https://github.com/abhi25t/EndoSCOP-V) |
+| **PathView-Bench** · 固定输入 | 23 个病理数据集，比较局部高倍视野与整张切片，设 14 项任务 | 病灶定位、数量估计及视野不足时的判断 | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139172) | [仓库](https://github.com/JoeyFe/PathView-Bench) |
+| **SORBE** · 固定输入 | 从病理文献的同组实验图片、图注和正文推断实验结论 | 结论是否正确，引用的图像能否支持结论 | [ICML 2026](https://icml.cc/virtual/2026/poster/64231) | [仓库](https://github.com/UniverseOfUniverse/SORBE) |
+| **MedLesionVQA** · 固定输入 | 体表病变图像，标注 94 类皮损、110 个部位和 96 种疾病 | 比较皮损描述与疾病诊断的准确性 | [ICLR 2026](https://iclr.cc/virtual/2026/poster/10010938) | [仓库](https://github.com/bytedance/MedLesionVQA) |
+| **FOCUS** · 固定输入 | 10 个眼底数据集，判断有无糖尿病视网膜病变、是否达到转诊标准，以及有无青光眼性视神经病变 | 不同地区与设备上的灵敏度、特异度和校准误差 | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139808) | [仓库](https://github.com/dsrestrepo/FOCUS-Retinal-Benchmark) |
+| **MedSG-Bench** · 固定输入 | 76 个数据集、10 种成像方式，要求在连续影像中定位变化或相同区域 | 分别计算变化区域和共有区域的定位准确率 | [NeurIPS 2025](https://neurips.cc/virtual/2025/poster/121815) | [仓库](https://github.com/Yuejingkun/MedSG-Bench) |
+| **M3CoTBench** · 固定输入 | 24 种检查、13 项任务，考查模型给出的影像判断依据 | 推理步骤的正确性与一致性，给出解释前后的答案差异 | [ICLR 2026](https://iclr.cc/virtual/2026/poster/10009430) | [仓库](https://github.com/juntaoJianggavin/M3CoTBench) |
+| **MedTEC-Bench** · 固定输入 | 胸片、脑 MRI、腹部 CT、眼底、皮肤镜和病理图像的图文匹配 | 比较识别检查类型、细微征象和否定表述的能力 | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139493) | [项目页](https://machine-intelligence-lab-wvu.github.io/MedTEC-Bench/) |
 
 <a id="g10"></a>
 
