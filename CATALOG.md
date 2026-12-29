@@ -1,6 +1,6 @@
 # 医学大模型评测目录
 
-[分类索引](README.md) · [数据集](DATASETS.md) · [CSV](benchmarks.csv) · [检索与纳入依据](METHODS.md)
+[分类索引](README.md) · [广义医学评测](RELATED.md) · [数据集](DATASETS.md) · [CSV](benchmarks.csv) · [检索与纳入依据](METHODS.md)
 
 目录按主要用途归类，样本量取自论文或作者注明版本的评测集。“指标与比较方法”是编者的建议。部分论文附有检索时的引用次数。
 

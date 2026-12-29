@@ -1,8 +1,8 @@
 # 检索范围与纳入依据
 
-[返回首页](README.md) · [完整目录](CATALOG.md)
+[返回首页](README.md) · [临床大模型目录](CATALOG.md) · [广义医学目录](RELATED.md) · [广义医学检索记录](#biomed-search)
 
-本轮覆盖 [2024-11-09 建库](https://github.com/mesomer/Collection-of-healthcare-benchmark/commit/4b25101)至 2026-12-29。回溯保留原有 11 项，并补充建库前仍常用的对照。范围是医学语言模型、多模态模型及其智能体，包含面向患者、临床团队和医学研究人员的任务。独立的图像分割、药物分子性质预测、仅报告模型成绩而未提供可复用评测设计的工作不纳入临床目录。
+临床大模型目录覆盖 [2024-11-09 建库](https://github.com/mesomer/Collection-of-healthcare-benchmark/commit/4b25101)至 2026-12-29。回溯保留原有 11 项，并补充建库前仍常用的对照。范围是医学语言模型、多模态模型及其智能体，包含面向患者、临床团队和医学研究人员的任务。独立的图像分割、药物分子性质预测、仅报告模型成绩而未提供可复用评测设计的工作不纳入临床目录。
 
 ## 从候选文献到目录
 
@@ -140,3 +140,40 @@ medical|clinical|health|patient|physician|radiolog|diagnos|hospital|surgic|EHR\b
 
 (ti:bench* OR ti:evaluat*) AND (ti:radiology OR ti:reasoning OR ti:pathology OR ti:video OR ti:imaging OR ti:surgical) AND (abs:clinical OR abs:medical)
 ```
+
+<a id="biomed-search"></a>
+
+## 广义医学检索记录（2026-12-29）
+
+[广义医学目录](RELATED.md)从临床和生物医学研究中的具体测量问题选题。研究对象可以是基因变异、组织切片、医疗器械、患者随访，也可以是地区就诊需求或人群环境暴露。优先收录有公开任务说明、数据入口、参照测量或评分程序的项目。比较研究须说明研究对象、比较方法和参照标准。
+
+### 期刊检索
+
+在 [Europe PMC](https://europepmc.org/RestfulWebService) 分别运行以下 12 组标题检索。按引用数降序，每组取前 1,000 条。共返回 5,221 条，按 DOI 去重，无 DOI 时使用记录 ID，合并后为 5,040 条。先筛选题名和出版来源，再核对重点候选的摘要、全文或项目资料。剔除将 challenge 用于临床难题、未实际开展方法比较的文献。下列各组共选入 40 项。
+
+每行关键词作为一组替换 `{主题}`，每组返回数见表。标题检索另以项目名称、学会竞赛和数据平台补充。
+
+```text
+TITLE:(benchmark* OR challenge* OR "comparative evaluation") AND TITLE:({主题}) AND FIRST_PDATE:[2024-11-09 TO 2026-12-29]
+```
+
+| 主题词 | 返回数 |
+| --- | ---: |
+| `"single-cell" OR "single cell" OR "spatial transcriptomics" OR "bulk RNA" OR "cytometry"` | 249 |
+| `"human genome" OR "variant calling" OR "human genetic" OR "variant interpretation" OR "genetic risk" OR "polygenic" OR "rare disease" OR "somatic variant"` | 100 |
+| `"microscopy" OR "cell tracking" OR "nuclei" OR "histopathology" OR "computational pathology" OR "digital pathology"` | 149 |
+| `"treatment effect" OR "survival analysis" OR "survival prediction" OR "clinical trials" OR "causal inference" OR "real-world evidence"` | 202 |
+| `"population health" OR "public health" OR "epidemic forecasting" OR "hospital admissions" OR "air pollution" OR "healthcare utilization" OR "mortality forecasting"` | 489 |
+| `"rehabilitation" OR "human activity recognition" OR "biomechanics" OR "gait" OR "fall detection" OR "wearable" OR "exercise recognition"` | 279 |
+| `"sleep" OR "seizure" OR "brain-computer" OR "EEG" OR "brain imaging" OR "Alzheimer" OR "neuroimaging" OR "Parkinson"` | 274 |
+| `"radiotherapy" OR "radiation therapy" OR "surgical" OR "endoscopy" OR "medical registration" OR "image registration" OR "image reconstruction"` | 869 |
+| `"electronic health record" OR "intensive care" OR "health records" OR "clinical prediction" OR "healthcare time series" OR "healthcare data" OR "patient trajectories"` | 206 |
+| `"nutrition" OR "mental health" OR "depression" OR "health equity" OR "fairness" OR "de-identification" OR "synthetic health" OR "mental workload"` | 897 |
+| `"ophthalmology" OR "retinal" OR "glaucoma" OR "dermatology" OR "dermoscopy" OR "chest x-ray" OR "dental" OR "mammography" OR "ultrasound"` | 734 |
+| `"systematic review" OR "biomedical information extraction" OR "biomedical text mining" OR "medical coding" OR "biomedical named entity" OR "evidence synthesis"` | 773 |
+
+### 竞赛、基准库与参考数据
+
+另从 [PhysioNet](https://physionet.org/challenge/)、[RSNA](https://www.rsna.org/artificial-intelligence/ai-image-challenge)、[Open Problems](https://openproblems.bio/benchmarks/)、[UCI](https://archive.ics.uci.edu/)、[TREC](https://www.trec-cds.org/)、[DrivenData](https://www.drivendata.org/competitions/) 及维护者网站按任务追溯，可回溯建库前的常用基准。以原始竞赛规则、正式出版记录或已发布的数据及评测程序为依据。按条目主来源计，这部分新增 124 项，连同期刊检索新增的 40 项和此前收录的 20 项，共 184 条。
+
+同一项目的论文、数据和评分程序合为一条。连续举办而题目基本相同的竞赛合列，如 ISIC。改变预测对象或参照标准时分列，如 PhysioNet 2024 考查心电图数字化，2025 考查查加斯病筛查。临床目录和广义医学目录按各自的任务计数，共用影像、病历或受试者的项目在汇总样本量时需去重。
