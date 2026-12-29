@@ -2,9 +2,9 @@
 
 [返回目录](CATALOG.md) · [下载数据集索引](datasets.csv)
 
-查找某项研究的材料，可在评测目录中点击“数据”。下表按获取条件排列，点击数据集名称可查看下载页、申请办法或论文中的数据声明。同一原始数据库可对应多项评测，表中只列本次核实的关联。
+查找某项研究的材料，可在评测目录中点击“数据”。下表按获取条件排列，点击数据集名称可查看下载页、申请办法或论文中的数据声明。“评测”栏列出使用该数据集的相关研究。
 
-能否修改、再分发或商用，取决于具体许可。许可栏摘录数据卡或作者声明，空白表示未核实。代码许可不自动适用于配套数据。本次核对日期为 2026-12-29，未申请受限数据或逐一试下载。
+数据许可决定修改、再分发和商业使用的条件。许可栏摘录数据卡或作者声明，空白表示未核实。资料核对日期为 2026-12-29。
 
 - [公开](#公开)（54）　作者提供公开下载地址或在仓库中附有数据。
 - [受限](#受限)（27）　作者限制访问，部分需注册、接受条款或申请授权。
@@ -115,7 +115,7 @@
 | 数据集或资料 | 许可 | 使用说明 | 评测 |
 | --- | --- | --- | --- |
 | <a id="d001"></a>[MedHELM 数据集清单](https://doi.org/10.1038/s41591-025-04151-2) |  | 16 份公开，7 份需申请，另有 14 份非公开资料。 | [MedHELM](CATALOG.md#b-d001) |
-| <a id="d002"></a>[Medmarks](https://github.com/MedARC-AI/medmarks) |  | 按仓库 Datasets 表逐项核对原数据许可，代码许可仅适用于代码。 | [Medmarks](CATALOG.md#b-d002) |
+| <a id="d002"></a>[Medmarks](https://github.com/MedARC-AI/medmarks) |  | 各子集的许可见仓库中的 Datasets 表。 | [Medmarks](CATALOG.md#b-d002) |
 | <a id="d003"></a>[MedBench（Liu 等）](https://medbench.opencompass.org.cn/) |  | 公开题库与平台自建题库并用，平台版本可能更新。 | [MedBench（Liu 等）](CATALOG.md#b-d003) |
 | <a id="d006"></a>[MultiMedEval 各子集](https://github.com/corentin-ryr/MultiMedEval) |  | 评测工具按来源加载，SLAKE 等需另备数据。 | [MultiMedEval](CATALOG.md#b-d006) |
 | <a id="d016"></a>[M3Retrieve](https://huggingface.co/collections/ArkaAcharya/m3retrieve-benchmarking-multimodal-retrieval-for-medicine-68f67e43f0bf271334690d07) |  | 作者汇集的检索子集，分别查阅原数据卡。 | [M3Retrieve](CATALOG.md#b-d016) |
