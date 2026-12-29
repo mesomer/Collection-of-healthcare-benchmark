@@ -6,12 +6,12 @@
 
 数据许可决定修改、再分发和商业使用的条件。许可栏摘录数据卡或作者声明，空白表示未核实。资料核对日期为 2026-12-29。
 
-- [公开](#公开)（54）　作者提供公开下载地址或在仓库中附有数据。
-- [受限](#受限)（27）　作者限制访问，部分需注册、接受条款或申请授权。
+- [公开](#公开)（76）　作者提供公开下载地址或在仓库中附有数据。
+- [受限](#受限)（34）　作者限制访问，部分需注册、接受条款或申请授权。
 - [平台](#平台)（1）　研究者提交算法，原始数据留在评测平台。
-- [混合](#混合)（22）　同一研究使用多份材料，各自的获取条件不同。
+- [混合](#混合)（34）　同一研究使用多份材料，各自的获取条件不同。
 - [不公开](#不公开)（2）　论文或项目明确说明不分发的部分。
-- [待核](#待核)（4）　尚未核实完整数据的获取方式。
+- [待核](#待核)（5）　尚未核实完整数据的获取方式。
 
 ## 公开
 
@@ -19,12 +19,12 @@
 | --- | --- | --- | --- |
 | <a id="d004"></a>[CMB](https://huggingface.co/datasets/FreedomIntelligence/CMB) | apache-2.0 | 考试题和临床病例分开存放。 | [CMB](CATALOG.md#b-d004) |
 | <a id="d007"></a>[JMedBench](https://huggingface.co/datasets/Coldog2333/JMedBench) |  | 日语各项任务按子目录组织。 | [JMedBench](CATALOG.md#b-d007) |
-| <a id="d008"></a>[MedQA](https://drive.google.com/file/d/1ImYUSLk9JbgHXOemfvyiDiirluZHPeQw/view) |  | 作者提供考试题及教材压缩包。 | [MedQA](CATALOG.md#b-d008)、[Medmarks](CATALOG.md#b-d002)、[MIRAGE](CATALOG.md#b-d015)、[CRAFT-MD](CATALOG.md#b-d040)、[AgentClinic](CATALOG.md#b-d042) |
-| <a id="d009"></a>[MedMCQA](https://github.com/MedMCQA/MedMCQA) |  | 区分训练集、验证集与测试集，核对答案可用性。 | [MedMCQA](CATALOG.md#b-d009)、[Medmarks](CATALOG.md#b-d002)、[MIRAGE](CATALOG.md#b-d015) |
+| <a id="d008"></a>[MedQA](https://drive.google.com/file/d/1ImYUSLk9JbgHXOemfvyiDiirluZHPeQw/view) |  | 作者提供考试题及教材压缩包。 | [MedQA](CATALOG.md#b-d008)、[Medmarks](CATALOG.md#b-d002)、[MIRAGE](CATALOG.md#b-d015)、[CRAFT-MD](CATALOG.md#b-d040)、[AgentClinic](CATALOG.md#b-d042)、[MultiMedQA](CATALOG.md#b-d101)、[MetaMedQA](CATALOG.md#b-d110) |
+| <a id="d009"></a>[MedMCQA](https://github.com/MedMCQA/MedMCQA) |  | 区分训练集、验证集与测试集，核对答案可用性。 | [MedMCQA](CATALOG.md#b-d009)、[Medmarks](CATALOG.md#b-d002)、[MIRAGE](CATALOG.md#b-d015)、[MultiMedQA](CATALOG.md#b-d101) |
 | <a id="d010"></a>[MMedBench](https://huggingface.co/datasets/Henrychur/MMedBench) | cc-by-nc-4.0 | 六语种试题，仅限非商业使用。 | [MMedBench](CATALOG.md#b-d010) |
 | <a id="d012"></a>[MedXpertQA](https://huggingface.co/datasets/TsinghuaC3I/MedXpertQA) | mit | MedXpertQA 的文本和图文题分组提供。 | [MedXpertQA](CATALOG.md#b-d012)、[Medmarks](CATALOG.md#b-d002) |
 | <a id="d013"></a>[TCM-Ladder](https://huggingface.co/datasets/timzzyus/TCM-Ladder) | cc-by-4.0 | 含中医文字、图像和视频试题。 | [TCM-Ladder](CATALOG.md#b-d013) |
-| <a id="d014"></a>[PubMedQA](https://github.com/pubmedqa/pubmedqa) |  | 人工标注、无标注与自动构造的问答分别存放。 | [PubMedQA](CATALOG.md#b-d014)、[Medmarks](CATALOG.md#b-d002)、[MIRAGE](CATALOG.md#b-d015)、[MedHallu](CATALOG.md#b-d093) |
+| <a id="d014"></a>[PubMedQA](https://github.com/pubmedqa/pubmedqa) |  | 人工标注、无标注与自动构造的问答分别存放。 | [PubMedQA](CATALOG.md#b-d014)、[Medmarks](CATALOG.md#b-d002)、[MIRAGE](CATALOG.md#b-d015)、[MedHallu](CATALOG.md#b-d093)、[MultiMedQA](CATALOG.md#b-d101) |
 | <a id="d015"></a>[MIRAGE](https://github.com/Teddy-XiongGZ/MIRAGE) |  | 题目见 benchmark.json，检索用语料需单独准备。 | [MIRAGE](CATALOG.md#b-d015) |
 | <a id="d022"></a>[MedOdyssey](https://github.com/JOHNNY-fans/MedOdyssey/tree/main/dataset) |  | 各长文本任务见仓库 dataset 目录。 | [MedOdyssey](CATALOG.md#b-d022) |
 | <a id="d026"></a>[MedCalc-Bench](https://github.com/ncbi-nlp/MedCalc-Bench) |  | 原版训练和测试文件见仓库，另有 Verified 修订版。 | [MedCalc-Bench](CATALOG.md#b-d026)、[Medmarks](CATALOG.md#b-d002) |
@@ -38,8 +38,8 @@
 | <a id="d043"></a>[MVME](https://github.com/LibertFan/AI_Hospital) |  | MVME 病例见 src/data/patients.json。 | [AI Hospital](CATALOG.md#b-d043) |
 | <a id="d044"></a>[3MDBench](https://huggingface.co/datasets/univanxx/3mdbench) |  | 图文远程问诊病例。 | [3MDBench](CATALOG.md#b-d044) |
 | <a id="d047"></a>[HealthBench](https://github.com/openai/simple-evals/blob/main/healthbench_eval.py) |  | 评分脚本的 INPUT_PATH、INPUT_PATH_HARD、INPUT_PATH_CONSENSUS 指向三份 JSONL 文件。 | [HealthBench](CATALOG.md#b-d047)、[Medmarks](CATALOG.md#b-d002) |
-| <a id="d048"></a>[LiveQA Medical](https://github.com/abachaa/LiveQA_MedicalTask_TREC2017) |  | TREC 2017 医疗咨询任务文件。 | [LiveQA Medical](CATALOG.md#b-d048) |
-| <a id="d049"></a>[MedicationQA](https://github.com/abachaa/Medication_QA_MedInfo2019) | cc-by-4.0 | 消费者用药问题及参考答案。 | [MedicationQA](CATALOG.md#b-d049) |
+| <a id="d048"></a>[LiveQA Medical](https://github.com/abachaa/LiveQA_MedicalTask_TREC2017) |  | TREC 2017 医疗咨询任务文件。 | [LiveQA Medical](CATALOG.md#b-d048)、[MultiMedQA](CATALOG.md#b-d101) |
+| <a id="d049"></a>[MedicationQA](https://github.com/abachaa/Medication_QA_MedInfo2019) | cc-by-4.0 | 消费者用药问题及参考答案。 | [MedicationQA](CATALOG.md#b-d049)、[MultiMedQA](CATALOG.md#b-d101) |
 | <a id="d050"></a>[HELPMed](https://huggingface.co/datasets/ambean/HELPMed) | mit | 十个医疗场景与人机试验资料。 | [HELPMed](CATALOG.md#b-d050) |
 | <a id="d052"></a>[CounselBench-Eval](https://huggingface.co/datasets/izi-ano/CounselBench-Eval) | cc-by-nc-nd-4.0 | 链接 CounselBench-Eval，包含专家评估。 | [CounselBench](CATALOG.md#b-d052) |
 | <a id="d054"></a>[MedAgentBench](https://github.com/stanfordmlgroup/MedAgentBench) |  | 评测任务和预装模拟病历的 FHIR 环境，参考程序另取。 | [MedAgentBench](CATALOG.md#b-d054) |
@@ -70,7 +70,29 @@
 | <a id="d097"></a>[CLINIC](https://huggingface.co/datasets/Agcs12/CLINIC) |  | 多语种安全与公平性题目。 | [CLINIC](CATALOG.md#b-d097) |
 | <a id="d098"></a>[MedMisBench](https://huggingface.co/datasets/HongjianZhou/MedMisBench) |  | 包含误导性上下文的医学试题。 | [MedMisBench](CATALOG.md#b-d098) |
 | <a id="d099"></a>[Cancer-Myth](https://huggingface.co/datasets/Cancer-Myth/Cancer-Myth) | cc-by-4.0 | 癌症咨询问题及错误前提标注。 | [Cancer-Myth](CATALOG.md#b-d099) |
-| <a id="ptb"></a>[PTB-XL](https://physionet.org/content/ptb-xl/) |  | 十二导联心电图。 | [ECG-Reasoning-Benchmark](CATALOG.md#b-d089) |
+| <a id="ptb"></a>[PTB-XL](https://physionet.org/content/ptb-xl/) |  | 十二导联心电图。 | [ECG-Reasoning-Benchmark](CATALOG.md#b-d089)、[多模态 AMIE](CATALOG.md#b-d140) |
+| <a id="d102"></a>[MedS-Bench](https://huggingface.co/datasets/Henrychur/MedS-Bench) |  | 链接为评测集，MedS-Ins 是配套训练集。 | [MedS-Bench](CATALOG.md#b-d102) |
+| <a id="d103"></a>[ScholarQA-Bio](https://github.com/AkariAsai/ScholarQABench/tree/main/data/scholarqa_bio) |  | 取 ScholarQABench 的 scholarqa_bio 子目录。 | [ScholarQA-Bio](CATALOG.md#b-d103) |
+| <a id="d104"></a>[MedQARo](https://github.com/ana-rogoz/MedQARo) | cc-by-nc-sa-4.0 | 仓库 Dataset 段提供外部下载链接。 | [MedQARo](CATALOG.md#b-d104) |
+| <a id="d106"></a>[AMEGA](https://github.com/DATEXIS/AMEGA-benchmark) |  | 仓库说明列出 24 个场景、163 题。复现时注明版本，作者要求避免转载题目。 | [AMEGA](CATALOG.md#b-d106) |
+| <a id="d107"></a>[PH-LLM 案例集](https://github.com/google-health/consumer-health-research/tree/main/phllm/data) |  | 857 例含训练和评测资料。作者另提供 100 个留出病例的模型回答。 | [PH-LLM 睡眠与运动案例](CATALOG.md#b-d107) |
+| <a id="d109"></a>[SonoInstruct / SonoBench](https://huggingface.co/datasets/Ssdaizi/SonoInstruct) | apache-2.0 | SonoBench 测试文件位于 SonoInstruct 的 parquet_full_test 目录。 | [SonoBench](CATALOG.md#b-d109) |
+| <a id="d110"></a>[MetaMedQA](https://huggingface.co/datasets/maximegmd/MetaMedQA) | cc-by-4.0 | 数据页提供测试集，原论文另列改编的 MedQA-USMLE 题目。 | [MetaMedQA](CATALOG.md#b-d110) |
+| <a id="d111"></a>[HealthAdvice](https://github.com/rachellea/LLMPatientSafety/tree/main/SupplementaryDocuments) |  | SupplementaryDocuments 内有问题、回答和医生的评估表。 | [HealthAdvice](CATALOG.md#b-d111) |
+| <a id="d112"></a>[HealthContradict](https://github.com/tinaboya/HealthContradict) |  | 仓库含问题、证据材料、查询和评测程序。 | [HealthContradict](CATALOG.md#b-d112) |
+| <a id="d114"></a>[AfriSpeech-Dialog](https://github.com/intron-innovation/AfriSpeech-Dialog) |  | 仓库 data 目录提供音频样本和元数据。按会话类型筛选医疗部分。 | [AfriSpeech-Dialog](CATALOG.md#b-d114) |
+| <a id="d115"></a>[RoBBR](https://huggingface.co/datasets/RoBBR-Benchmark/RoBBR) | cc-by-nc-4.0 | 数据页列出研究报告和偏倚评估任务。 | [RoBBR](CATALOG.md#b-d115) |
+| <a id="d116"></a>[CMedCalc-Bench](https://github.com/Zhihong-Zhu/CMedCalc-Bench) |  | 仓库提供题目及中间步骤的评测工具。 | [CMedCalc-Bench](CATALOG.md#b-d116) |
+| <a id="d121"></a>[CMedTEB](https://huggingface.co/datasets/PhilipGAQ/CMedTEB) | cc-by-nc-sa-4.0 | CARE 项目发布的中文医学文本向量评测集。 | [CMedTEB](CATALOG.md#b-d121) |
+| <a id="d123"></a>[MedEinst](https://huggingface.co/datasets/zhui711/MedEinst) | cc-by-4.0 | 成对保留对照病例与改写病例。 | [MedEinst](CATALOG.md#b-d123) |
+| <a id="d124"></a>[MedErrBench](https://github.com/congboma/MedErrBench) |  | 按语言分别提供训练、验证和测试文件。 | [MedErrBench](CATALOG.md#b-d124) |
+| <a id="d125"></a>[ClinHallu](https://huggingface.co/datasets/Alibaba-DAMO-Academy/ClinHallu) |  | 项目另附分阶段判定脚本和提示模板。 | [ClinHallu](CATALOG.md#b-d125) |
+| <a id="d127"></a>[MedSNIP-Bench](https://huggingface.co/datasets/MBZUAI/MedSNIP) | cc-by-4.0 | 数据页为 MedSNIP，评测部分名为 MedSNIP-Bench。 | [MedSNIP-Bench](CATALOG.md#b-d127) |
+| <a id="d130"></a>[MedCUA-Bench](https://github.com/Jia7878/MedCUA-BenchMark) |  | 项目提供场景文件及 OpenEMR、OHIF 环境说明。 | [MedCUA-Bench](CATALOG.md#b-d130) |
+| <a id="d131"></a>[MedMT-Bench](https://github.com/hiyyc/MedMT-Bench) |  | 测试对话见 datas 目录。 | [MedMT-Bench](CATALOG.md#b-d131) |
+| <a id="d135"></a>[TrialDesignBench](https://github.com/hanktang-research/TrialDesignBench) | cc-by-4.0 | 仓库第二版提供试验字段及专家参考方案，初版见 v1.0 标签。 | [TrialDesignBench](CATALOG.md#b-d135) |
+| <a id="d137"></a>[DiagRare-Bench](https://huggingface.co/datasets/Dharini24/DiagRare_Bench) | apache-2.0 | 项目同时提供病例和排序分析程序。 | [DiagRare-Bench](CATALOG.md#b-d137) |
+| <a id="scin"></a>[SCIN](https://github.com/google-research-datasets/scin) | SCIN Data Use License | 志愿者提供的皮肤照片、病史及皮肤科医生标注。 | [多模态 AMIE](CATALOG.md#b-d140) |
 
 ## 受限
 
@@ -97,12 +119,19 @@
 | <a id="d076"></a>[CXR-QBA](https://physionet.org/content/mimic-ext-cxr-qba/1.0.0/) |  | 问答、定位标注和原始胸片均按 PhysioNet 规定获取。 | [CXR-QBA](CATALOG.md#b-d076) |
 | <a id="d084"></a>[MedLesionVQA](https://github.com/bytedance/MedLesionVQA) |  | 按 README 要求邮件申请测试集和验证集。 | [MedLesionVQA](CATALOG.md#b-d084) |
 | <a id="mimic3"></a>[MIMIC-III](https://physionet.org/content/mimiciii/1.4/) |  | 重症监护记录，须完成资质认证。 | [ClinicalBench](CATALOG.md#b-d030)、[MedAgentGym](CATALOG.md#b-d053) |
-| <a id="mimic4"></a>[MIMIC-IV](https://physionet.org/content/mimiciv/) |  | 结构化住院和重症监护记录，复现时核对数据版本。 | [CLUE（临床版）](CATALOG.md#b-d018)、[M4Bench](CATALOG.md#b-d025)、[ClinicalBench](CATALOG.md#b-d030)、[MIMIC-CDM](CATALOG.md#b-d032)、[LongMedBench](CATALOG.md#b-d033)、[AgentClinic](CATALOG.md#b-d042)、[DischargeSim](CATALOG.md#b-d051)、[MedAgentBoard](CATALOG.md#b-d056)、[MedUIGym](CATALOG.md#b-d061) |
-| <a id="notes"></a>[MIMIC-IV-Note](https://physionet.org/content/mimic-iv-note/) |  | 出院小结与放射报告，和结构化记录分开发布。 | [CLUE（临床版）](CATALOG.md#b-d018)、[EHRNote-ChatQA](CATALOG.md#b-d023)、[LongMedBench](CATALOG.md#b-d033) |
-| <a id="cxr"></a>[MIMIC-CXR](https://physionet.org/content/mimic-cxr/) |  | 原始胸片和报告。 | [MedHEB](CATALOG.md#b-d017)、[CXR-QBA](CATALOG.md#b-d076) |
-| <a id="jpg"></a>[MIMIC-CXR-JPG](https://physionet.org/content/mimic-cxr-jpg/) |  | 胸片的 JPEG 版本和结构化标签。 | [CXReasonBench](CATALOG.md#b-d075)、[CARES（视觉版）](CATALOG.md#b-d096) |
+| <a id="mimic4"></a>[MIMIC-IV](https://physionet.org/content/mimiciv/) |  | 结构化住院和重症监护记录，复现时核对数据版本。 | [CLUE（临床版）](CATALOG.md#b-d018)、[M4Bench](CATALOG.md#b-d025)、[ClinicalBench](CATALOG.md#b-d030)、[MIMIC-CDM](CATALOG.md#b-d032)、[LongMedBench](CATALOG.md#b-d033)、[AgentClinic](CATALOG.md#b-d042)、[DischargeSim](CATALOG.md#b-d051)、[MedAgentBoard](CATALOG.md#b-d056)、[MedUIGym](CATALOG.md#b-d061)、[LLM Benchmark for Clinical-Decision Support](CATALOG.md#b-d105)、[PhysAssistBench](CATALOG.md#b-d132)、[MedMCP-Calc](CATALOG.md#b-d119)、[MediEval](CATALOG.md#b-d120) |
+| <a id="notes"></a>[MIMIC-IV-Note](https://physionet.org/content/mimic-iv-note/) |  | 出院小结与放射报告，和结构化记录分开发布。 | [CLUE（临床版）](CATALOG.md#b-d018)、[EHRNote-ChatQA](CATALOG.md#b-d023)、[LongMedBench](CATALOG.md#b-d033)、[LLM Benchmark for Clinical-Decision Support](CATALOG.md#b-d105)、[MedCPEnv](CATALOG.md#b-d133) |
+| <a id="cxr"></a>[MIMIC-CXR](https://physionet.org/content/mimic-cxr/) |  | 原始胸片和报告。 | [MedHEB](CATALOG.md#b-d017)、[CXR-QBA](CATALOG.md#b-d076)、[MedMAP](CATALOG.md#b-d138) |
+| <a id="jpg"></a>[MIMIC-CXR-JPG](https://physionet.org/content/mimic-cxr-jpg/) |  | 胸片的 JPEG 版本和结构化标签。 | [CXReasonBench](CATALOG.md#b-d075)、[CARES（视觉版）](CATALOG.md#b-d096)、[MedMAP](CATALOG.md#b-d138) |
 | <a id="eicu"></a>[eICU-CRD](https://physionet.org/content/eicu-crd/) |  | 多中心重症监护数据库。 | [M4Bench](CATALOG.md#b-d025)、[MedAgentGym](CATALOG.md#b-d053) |
 | <a id="ecg"></a>[MIMIC-IV-ECG](https://physionet.org/content/mimic-iv-ecg/1.0/) |  | 诊断性心电图波形。 | [ECG-Reasoning-Benchmark](CATALOG.md#b-d089) |
+| <a id="d105"></a>[LLM Benchmark for Clinical-Decision Support](https://github.com/BIMSBbioinfo/medLLMbenchmark) |  | 按仓库说明从 MIMIC-IV、急诊记录和临床笔记重建。 | [LLM Benchmark for Clinical-Decision Support](CATALOG.md#b-d105) |
+| <a id="d108"></a>[Merlin 腹部 CT 与报告](https://stanfordaimi.azurewebsites.net/datasets/60b9c7ff-877b-48ce-96c3-0194c8205c40) |  | 通过 Stanford AIMI 数据平台获取。配对资料总量与预训练用量不同。 | [Merlin 腹部 CT](CATALOG.md#b-d108) |
+| <a id="d117"></a>[MedFact](https://www.codabench.org/competitions/16786/) |  | 竞赛版通过 Codabench 报名下载，2026 年赛程已结束。 | [MedFact](CATALOG.md#b-d117) |
+| <a id="d120"></a>[MediEval](https://github.com/ZhanQu945/MediEval) |  | 按仓库说明准备 MIMIC-IV 和 UMLS 文件。 | [MediEval](CATALOG.md#b-d120) |
+| <a id="d128"></a>[GPAgentBench-2K](https://huggingface.co/datasets/Frank-xd/GPAgentBench-2K) | cc-by-nc-4.0 | 登录并接受使用条件，训练集 1,943 例，测试集 485 例。 | [GPAgentBench-2K](CATALOG.md#b-d128) |
+| <a id="d132"></a>[PhysAssistBench](https://github.com/HINTLab/PhysAssistBench) |  | MIMIC-IV 衍生的评测会话须经 PhysioNet 认证。 | [PhysAssistBench](CATALOG.md#b-d132) |
+| <a id="ed"></a>[MIMIC-IV-ED](https://physionet.org/content/mimic-iv-ed/2.2/) |  | 急诊就诊与分诊记录，另需匹配临床笔记和住院记录。 | [LLM Benchmark for Clinical-Decision Support](CATALOG.md#b-d105) |
 
 ## 平台
 
@@ -136,6 +165,18 @@
 | <a id="d089"></a>[ECG-Reasoning-Benchmark](https://huggingface.co/datasets/Jwoo5/ECG-Reasoning-Benchmark) | odbl | 题目与测量结果可查，原始波形来自 PTB-XL 和 MIMIC-IV-ECG。 | [ECG-Reasoning-Benchmark](CATALOG.md#b-d089) |
 | <a id="d092"></a>[MEDEC](https://github.com/abachaa/MEDEC#data-access) |  | MEDEC-MS 公开，MEDEC-UW 验证和测试集需要审批。 | [MEDEC](CATALOG.md#b-d092)、[Medmarks](CATALOG.md#b-d002) |
 | <a id="d096"></a>[CARES（视觉版）](https://github.com/richard-peng-xia/CARES/tree/main/data) |  | 评测题与影像分开，MIMIC-CXR-JPG 需授权。 | [CARES（视觉版）](CATALOG.md#b-d096) |
+| <a id="d101"></a>[MultiMedQA / HealthSearchQA](https://www.nature.com/articles/s41586-023-06291-2) |  | HealthSearchQA 见 Nature 原论文补充文件，其余六套题库按来源获取。 | [MultiMedQA](CATALOG.md#b-d101) |
+| <a id="d113"></a>[ChallengeClinicalQA](https://github.com/HanjieChen/ChallengeClinicalQA) |  | 仓库提供 Medbullets 和 JAMA 病例链接，后者须从原刊查阅。 | [ChallengeClinicalQA](CATALOG.md#b-d113) |
+| <a id="d118"></a>[Asclepius](https://github.com/ljwztc/Asclepius) |  | 开发集有 100 道附答案的题，测试集答案由评测方保留。 | [Asclepius](CATALOG.md#b-d118) |
+| <a id="d119"></a>[MedMCP-Calc](https://github.com/SPIRAL-MED/MedMCP-Calc) |  | 评测依赖 PostgreSQL，模拟病历来自 MIMIC-IV 和合成资料。 | [MedMCP-Calc](CATALOG.md#b-d119) |
+| <a id="d122"></a>[MedMultiBench](https://github.com/pkusixspace/MedMultiBench) |  | 仓库按任务存放材料，底层影像来自多个公开数据集。 | [MedMultiBench](CATALOG.md#b-d122) |
+| <a id="d126"></a>[MMedAgentBench](https://github.com/ZhangXiangyi0523/MMedAgentBench) |  | 作者说明仅发布样例，完整病例尚待伦理审查。 | [MMedAgentBench](CATALOG.md#b-d126) |
+| <a id="d133"></a>[MedCPEnv](https://huggingface.co/datasets/skylenage/MedCPEnv-Dataset) | mit | 作者发布模拟病例和费用表。原始出院小结来自 MIMIC-IV-Note。 | [MedCPEnv](CATALOG.md#b-d133) |
+| <a id="d134"></a>[Auto-MD-bench](https://github.com/Edwin0080/Auto-MD-bench) |  | SEER 和 PhysioNet 的部分数据需授权，按任务核对来源。 | [Auto-MD-bench](CATALOG.md#b-d134) |
+| <a id="d136"></a>[MedDecide-Bench](https://huggingface.co/datasets/abhinand/MedDecide-Bench) | cc0-1.0 | 公开部分为 confirm_general 的 5,988 题，完整评测含多个子集。 | [MedDecide-Bench](CATALOG.md#b-d136) |
+| <a id="d138"></a>[MedMAP](https://github.com/cerai-iitm/MedMAP) |  | 按来源准备影像及配套资料，MIMIC-CXR 需申请。 | [MedMAP](CATALOG.md#b-d138) |
+| <a id="d139"></a>[AMIE 文字问诊](https://www.thefederation.uk/sites/default/files/documents/Station%202%20Scenario%20Pack%20%2816%29.pdf) |  | 英国考站脚本可直接下载，其他场景可向研究团队申请。 | [AMIE 文字问诊](CATALOG.md#b-d139) |
+| <a id="d140"></a>[多模态 AMIE](https://pmc.ncbi.nlm.nih.gov/articles/PMC13190284/) |  | 皮肤照片来自 SCIN，心电图来自 PTB-XL。临床文书由研究团队编写，其他考站材料可向作者申请。 | [多模态 AMIE](CATALOG.md#b-d140) |
 
 ## 不公开
 
@@ -152,3 +193,4 @@
 | <a id="d045"></a>[ClinMAS](https://github.com/HICAI-ZJU/ClinMAS) |  | 程序可生成病例，未核实完整知识图谱和病例的分发范围。 | [ClinMAS](CATALOG.md#b-d045) |
 | <a id="d060"></a>[REAL-MED](https://neurips.cc/virtual/2026/poster/139773) |  | 论文指向的匿名仓库返回 401，尚未核实替代下载地址。 | [REAL-MED](CATALOG.md#b-d060) |
 | <a id="d100"></a>[CSEDB](https://github.com/Medlinker-MG/CSEDB) |  | 仓库提供评估结果与补充资料，未确认全部题目能否下载。 | [CSEDB](CATALOG.md#b-d100) |
+| <a id="d129"></a>[ObGynLongBench](https://github.com/xiangjun2003/ObgynLongbench) |  | 仓库提供示例及评分程序，完整病历获取方式待核。 | [ObGynLongBench](CATALOG.md#b-d129) |
