@@ -1,6 +1,6 @@
 # 医学大模型与广义医学评测目录
 
-[临床大模型](CATALOG.md) · [广义医学](RELATED.md) · [临床数据集](DATASETS.md) · [临床 CSV](benchmarks.csv) · [广义医学 CSV](related.csv) · [检索方法](METHODS.md) · [2024 年版](https://github.com/mesomer/Collection-of-healthcare-benchmark/blob/7f27181547b9f62e07a4303c7ea2e482c3d3eb0f/README.md)
+[English](en/README.md) · [临床大模型](CATALOG.md) · [广义医学](RELATED.md) · [临床数据集](DATASETS.md) · [临床 CSV](benchmarks.csv) · [广义医学 CSV](related.csv) · [检索方法](METHODS.md) · [2024 年版](https://github.com/mesomer/Collection-of-healthcare-benchmark/blob/7f27181547b9f62e07a4303c7ea2e482c3d3eb0f/README.md)
 
 截至 2026 年 12 月 29 日，[临床大模型目录](CATALOG.md)收录 140 项研究和数据资源，侧重医学语言模型、多模态模型与医疗智能体。[广义医学目录](RELATED.md)收录 26 个方向的 184 条记录，涵盖 57 项基准、66 项竞赛及 61 项参考资料、比较研究和评测平台。
 
